@@ -1,0 +1,3 @@
+{
+  "_help": "Your application tracker for leadership roles. Company name must match companies.json. The status shows as a tag next to the company on the page. Edit any time on GitHub (pencil icon) and the page picks it up on the next update."
+}
