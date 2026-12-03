@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:54+00:00",
+ "updated": "2026-12-03T22:41+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -35,10 +35,10 @@
    "office_quote": "",
    "pay": "$275K\u2013$350K",
    "posted": "2026-11-25",
-   "age_days": 7,
+   "age_days": 8,
    "stale": false,
    "source": "Greenhouse",
-   "score": 100,
+   "score": 90,
    "new": false
   },
   {
@@ -162,6 +162,26 @@
    "new": false
   },
   {
+   "id": "gh-samsara-8353780",
+   "company": "Samsara",
+   "status": "",
+   "title": "AVP, Federal Sales",
+   "url": "https://www.samsara.com/company/careers/roles/8353780?gh_jid=8353780",
+   "category": "VP of Sales",
+   "location": "Remote - US",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
+   "pay": "$440K\u2013$550K",
+   "posted": "2026-11-13",
+   "age_days": 19,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
    "id": "gh-stripe-8382002",
    "company": "Stripe",
    "status": "",
@@ -175,7 +195,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-13",
-   "age_days": 19,
+   "age_days": 20,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -195,27 +215,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-13",
-   "age_days": 19,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
-   "id": "gh-samsara-8353780",
-   "company": "Samsara",
-   "status": "",
-   "title": "AVP, Federal Sales",
-   "url": "https://www.samsara.com/company/careers/roles/8353780?gh_jid=8353780",
-   "category": "VP of Sales",
-   "location": "Remote - US",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
-   "pay": "$440K\u2013$550K",
-   "posted": "2026-11-13",
-   "age_days": 19,
+   "age_days": 20,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -375,7 +375,7 @@
    "office_quote": "",
    "pay": "$425K \u2022 Offers Equity \u2022 OTE 50/50",
    "posted": "2026-10-14",
-   "age_days": 49,
+   "age_days": 50,
    "stale": false,
    "source": "Ashby",
    "score": 70,
@@ -695,7 +695,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-07-10",
-   "age_days": 145,
+   "age_days": 146,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -715,7 +715,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-07-10",
-   "age_days": 145,
+   "age_days": 146,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -735,7 +735,7 @@
    "office_quote": "",
    "pay": "$370K\u2013$390K",
    "posted": "2026-01-23",
-   "age_days": 313,
+   "age_days": 314,
    "stale": true,
    "source": "Lever",
    "score": 40,
@@ -759,7 +759,7 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 171
+   "open_roles": 163
   },
   {
    "company": "Anthropic",
@@ -783,7 +783,7 @@
    "company": "Brex",
    "ats": "Greenhouse",
    "slug": "brex",
-   "open_roles": 271
+   "open_roles": 267
   },
   {
    "company": "Campfire",
@@ -807,19 +807,19 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 118
+   "open_roles": 117
   },
   {
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 862
+   "open_roles": 857
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 388
+   "open_roles": 386
   },
   {
    "company": "Decagon",
@@ -843,7 +843,7 @@
    "company": "Figma",
    "ats": "Greenhouse",
    "slug": "figma",
-   "open_roles": 134
+   "open_roles": 136
   },
   {
    "company": "Glean",
@@ -855,7 +855,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 372
+   "open_roles": 371
   },
   {
    "company": "Hex",
@@ -891,7 +891,7 @@
    "company": "Mercury",
    "ats": "Greenhouse",
    "slug": "mercury",
-   "open_roles": 68
+   "open_roles": 69
   },
   {
    "company": "Modern Treasury",
@@ -909,13 +909,13 @@
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 189
+   "open_roles": 190
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 241
+   "open_roles": 242
   },
   {
    "company": "Nooks",
@@ -927,7 +927,7 @@
    "company": "Notion",
    "ats": "Ashby",
    "slug": "notion",
-   "open_roles": 177
+   "open_roles": 178
   },
   {
    "company": "Numeric",
@@ -939,7 +939,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 884
+   "open_roles": 883
   },
   {
    "company": "Palantir",
@@ -957,7 +957,7 @@
    "company": "Perplexity",
    "ats": "Ashby",
    "slug": "perplexity",
-   "open_roles": 145
+   "open_roles": 144
   },
   {
    "company": "Persona",
@@ -987,13 +987,13 @@
    "company": "Ramp",
    "ats": "Ashby",
    "slug": "ramp",
-   "open_roles": 173
+   "open_roles": 176
   },
   {
    "company": "Replit",
    "ats": "Ashby",
    "slug": "replit",
-   "open_roles": 39
+   "open_roles": 38
   },
   {
    "company": "Rho",
@@ -1011,7 +1011,7 @@
    "company": "Rogo",
    "ats": "Ashby",
    "slug": "rogo",
-   "open_roles": 106
+   "open_roles": 108
   },
   {
    "company": "Samsara",
@@ -1023,13 +1023,13 @@
    "company": "Sardine",
    "ats": "Ashby",
    "slug": "sardine",
-   "open_roles": 39
+   "open_roles": 38
   },
   {
    "company": "Scale AI",
    "ats": "Greenhouse",
    "slug": "scaleai",
-   "open_roles": 163
+   "open_roles": 162
   },
   {
    "company": "Sierra",
@@ -1053,7 +1053,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 759
+   "open_roles": 760
   },
   {
    "company": "Supabase",
