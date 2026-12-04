@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:18+00:00",
+ "updated": "2026-12-04T16:01+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -235,7 +235,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 22,
+   "age_days": 23,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -315,7 +315,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 31,
+   "age_days": 32,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -779,13 +779,13 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 162
+   "open_roles": 163
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 651
+   "open_roles": 654
   },
   {
    "company": "Attio",
@@ -797,7 +797,7 @@
    "company": "Baseten",
    "ats": "Ashby",
    "slug": "baseten",
-   "open_roles": 108
+   "open_roles": 109
   },
   {
    "company": "Brex",
@@ -815,7 +815,7 @@
    "company": "Clay",
    "ats": "Ashby",
    "slug": "claylabs",
-   "open_roles": 63
+   "open_roles": 62
   },
   {
    "company": "Cockroach Labs",
@@ -839,7 +839,7 @@
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 386
+   "open_roles": 390
   },
   {
    "company": "Decagon",
@@ -857,19 +857,19 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 94
+   "open_roles": 95
   },
   {
    "company": "Figma",
    "ats": "Greenhouse",
    "slug": "figma",
-   "open_roles": 135
+   "open_roles": 136
   },
   {
    "company": "Glean",
    "ats": "Greenhouse",
    "slug": "gleanwork",
-   "open_roles": 113
+   "open_roles": 112
   },
   {
    "company": "Harvey",
@@ -887,7 +887,7 @@
    "company": "Kombo",
    "ats": "Ashby",
    "slug": "kombo",
-   "open_roles": 18
+   "open_roles": 20
   },
   {
    "company": "Legora",
@@ -923,13 +923,13 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 427
+   "open_roles": 428
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 190
+   "open_roles": 189
   },
   {
    "company": "Navan",
@@ -959,13 +959,13 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 886
+   "open_roles": 885
   },
   {
    "company": "Palantir",
    "ats": "Lever",
    "slug": "palantir",
-   "open_roles": 304
+   "open_roles": 303
   },
   {
    "company": "Partiful",
@@ -989,7 +989,7 @@
    "company": "Pigment",
    "ats": "Lever",
    "slug": "pigment",
-   "open_roles": 126
+   "open_roles": 124
   },
   {
    "company": "Pinecone",
@@ -1001,7 +1001,7 @@
    "company": "Plaid",
    "ats": "Ashby",
    "slug": "plaid",
-   "open_roles": 145
+   "open_roles": 144
   },
   {
    "company": "Ramp",
@@ -1037,7 +1037,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 298
+   "open_roles": 299
   },
   {
    "company": "Sardine",
@@ -1073,13 +1073,13 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 758
+   "open_roles": 756
   },
   {
    "company": "Supabase",
    "ats": "Ashby",
    "slug": "supabase",
-   "open_roles": 82
+   "open_roles": 83
   },
   {
    "company": "Tabs",
@@ -1109,7 +1109,7 @@
    "company": "Vanta",
    "ats": "Ashby",
    "slug": "vanta",
-   "open_roles": 56
+   "open_roles": 57
   },
   {
    "company": "Vercel",
