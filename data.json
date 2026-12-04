@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:01+00:00",
+ "updated": "2026-12-04T19:02+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -75,27 +75,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-09",
-   "age_days": 24,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
-   "id": "gh-brex-8928812002",
-   "company": "Brex",
-   "status": "",
-   "title": "Senior Director, Client Sales",
-   "url": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
-   "category": "Director of Sales",
-   "location": "New York, New York, United States",
-   "tag": "NYC",
-   "office_days": 3,
-   "office": "3 days",
-   "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
-   "pay": "$316K\u2013$395K",
-   "posted": "2026-11-03",
-   "age_days": 30,
+   "age_days": 25,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -242,6 +222,26 @@
    "new": false
   },
   {
+   "id": "gh-brex-8928812002",
+   "company": "Brex",
+   "status": "",
+   "title": "Senior Director, Client Sales",
+   "url": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
+   "category": "Director of Sales",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": 3,
+   "office": "3 days",
+   "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
+   "pay": "$316K\u2013$395K",
+   "posted": "2026-11-03",
+   "age_days": 31,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
    "id": "gh-anthropic-5459272008",
    "company": "Anthropic",
    "status": "",
@@ -275,7 +275,7 @@
    "office_quote": "",
    "pay": "$340K \u2022 Offers Equity \u2022 OTE 50/50",
    "posted": "2026-10-07",
-   "age_days": 57,
+   "age_days": 58,
    "stale": false,
    "source": "Ashby",
    "score": 80,
@@ -295,7 +295,7 @@
    "office_quote": "",
    "pay": "$318K\u2013$425K",
    "posted": "2026-09-08",
-   "age_days": 86,
+   "age_days": 87,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -342,46 +342,6 @@
    "new": false
   },
   {
-   "id": "ab-harvey-8eb10df5-5af8-4538-921a-da5299df21db",
-   "company": "Harvey",
-   "status": "",
-   "title": "Head of Mid Market Sales, North America",
-   "url": "https://jobs.ashbyhq.com/harvey/8eb10df5-5af8-4538-921a-da5299df21db",
-   "category": "Head of Sales",
-   "location": "Chicago",
-   "tag": "Remote",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$425K \u2022 Offers Equity \u2022 OTE 50/50",
-   "posted": "2026-10-15",
-   "age_days": 49,
-   "stale": false,
-   "source": "Ashby",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "ab-harvey-c7ee8a85-2483-4325-842e-137a9d6f2011",
-   "company": "Harvey",
-   "status": "",
-   "title": "Head of Mid Market Sales, North America",
-   "url": "https://jobs.ashbyhq.com/harvey/c7ee8a85-2483-4325-842e-137a9d6f2011",
-   "category": "Head of Sales",
-   "location": "San Francisco",
-   "tag": "Remote",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$425K \u2022 Offers Equity \u2022 OTE 50/50",
-   "posted": "2026-10-14",
-   "age_days": 50,
-   "stale": false,
-   "source": "Ashby",
-   "score": 70,
-   "new": false
-  },
-  {
    "id": "gh-alphasense-8870248002",
    "company": "AlphaSense",
    "status": "",
@@ -395,7 +355,7 @@
    "office_quote": "",
    "pay": "$212K\u2013$270K",
    "posted": "2026-10-08",
-   "age_days": 56,
+   "age_days": 57,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -415,7 +375,7 @@
    "office_quote": "",
    "pay": "$212K\u2013$270K",
    "posted": "2026-10-08",
-   "age_days": 56,
+   "age_days": 57,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -435,7 +395,7 @@
    "office_quote": "",
    "pay": "$340K \u2022 Offers Equity \u2022 OTE 50/50",
    "posted": "2026-10-07",
-   "age_days": 57,
+   "age_days": 58,
    "stale": false,
    "source": "Ashby",
    "score": 70,
@@ -455,7 +415,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-09-15",
-   "age_days": 79,
+   "age_days": 80,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -535,7 +495,7 @@
    "office_quote": "Decagon is a fully in person company based in our New York office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-20",
-   "age_days": 105,
+   "age_days": 106,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -779,13 +739,13 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 163
+   "open_roles": 162
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 654
+   "open_roles": 656
   },
   {
    "company": "Attio",
@@ -803,7 +763,7 @@
    "company": "Brex",
    "ats": "Greenhouse",
    "slug": "brex",
-   "open_roles": 267
+   "open_roles": 255
   },
   {
    "company": "Campfire",
@@ -821,7 +781,7 @@
    "company": "Cockroach Labs",
    "ats": "Greenhouse",
    "slug": "cockroachlabs",
-   "open_roles": 8
+   "open_roles": 7
   },
   {
    "company": "Cohere",
@@ -833,19 +793,19 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 858
+   "open_roles": 845
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 390
+   "open_roles": 391
   },
   {
    "company": "Decagon",
    "ats": "Ashby",
    "slug": "decagon",
-   "open_roles": 92
+   "open_roles": 91
   },
   {
    "company": "Drata",
@@ -869,13 +829,13 @@
    "company": "Glean",
    "ats": "Greenhouse",
    "slug": "gleanwork",
-   "open_roles": 112
+   "open_roles": 118
   },
   {
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 372
+   "open_roles": 369
   },
   {
    "company": "Hex",
@@ -893,7 +853,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 323
+   "open_roles": 322
   },
   {
    "company": "Linear",
@@ -911,7 +871,7 @@
    "company": "Mercury",
    "ats": "Greenhouse",
    "slug": "mercury",
-   "open_roles": 69
+   "open_roles": 68
   },
   {
    "company": "Modern Treasury",
@@ -923,19 +883,19 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 428
+   "open_roles": 431
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 189
+   "open_roles": 187
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 238
+   "open_roles": 234
   },
   {
    "company": "Nooks",
@@ -959,13 +919,13 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 885
+   "open_roles": 881
   },
   {
    "company": "Palantir",
    "ats": "Lever",
    "slug": "palantir",
-   "open_roles": 303
+   "open_roles": 302
   },
   {
    "company": "Partiful",
@@ -1001,13 +961,13 @@
    "company": "Plaid",
    "ats": "Ashby",
    "slug": "plaid",
-   "open_roles": 144
+   "open_roles": 142
   },
   {
    "company": "Ramp",
    "ats": "Ashby",
    "slug": "ramp",
-   "open_roles": 179
+   "open_roles": 177
   },
   {
    "company": "Replit",
@@ -1055,13 +1015,13 @@
    "company": "Sierra",
    "ats": "Ashby",
    "slug": "sierra",
-   "open_roles": 202
+   "open_roles": 203
   },
   {
    "company": "Sigma Computing",
    "ats": "Greenhouse",
    "slug": "sigmacomputing",
-   "open_roles": 83
+   "open_roles": 82
   },
   {
    "company": "Spade",
@@ -1073,7 +1033,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 756
+   "open_roles": 752
   },
   {
    "company": "Supabase",
@@ -1109,7 +1069,7 @@
    "company": "Vanta",
    "ats": "Ashby",
    "slug": "vanta",
-   "open_roles": 57
+   "open_roles": 56
   },
   {
    "company": "Vercel",
@@ -1121,7 +1081,7 @@
    "company": "Writer",
    "ats": "Ashby",
    "slug": "writer",
-   "open_roles": 46
+   "open_roles": 47
   }
  ],
  "missing": [
