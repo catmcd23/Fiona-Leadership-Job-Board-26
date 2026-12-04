@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:16+00:00",
+ "updated": "2026-12-04T07:16+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -15,7 +15,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-12-01",
-   "age_days": 2,
+   "age_days": 3,
    "stale": false,
    "source": "Ashby",
    "score": 100,
@@ -55,7 +55,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office - Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-11",
-   "age_days": 21,
+   "age_days": 22,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -255,7 +255,7 @@
    "office_quote": "",
    "pay": "$310K\u2013$360K",
    "posted": "2026-10-23",
-   "age_days": 41,
+   "age_days": 42,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -495,7 +495,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-09-01",
-   "age_days": 93,
+   "age_days": 94,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -779,13 +779,13 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 163
+   "open_roles": 164
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 648
+   "open_roles": 647
   },
   {
    "company": "Attio",
@@ -833,7 +833,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 856
+   "open_roles": 854
   },
   {
    "company": "Datadog",
@@ -857,7 +857,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 96
+   "open_roles": 95
   },
   {
    "company": "Figma",
@@ -875,7 +875,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 370
+   "open_roles": 372
   },
   {
    "company": "Hex",
@@ -935,7 +935,7 @@
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 242
+   "open_roles": 238
   },
   {
    "company": "Nooks",
@@ -959,7 +959,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 885
+   "open_roles": 884
   },
   {
    "company": "Palantir",
@@ -1055,7 +1055,7 @@
    "company": "Sierra",
    "ats": "Ashby",
    "slug": "sierra",
-   "open_roles": 200
+   "open_roles": 202
   },
   {
    "company": "Sigma Computing",
