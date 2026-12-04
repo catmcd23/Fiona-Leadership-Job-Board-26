@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:11+00:00",
+ "updated": "2026-12-04T04:16+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -555,7 +555,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 120,
+   "age_days": 121,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -575,7 +575,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 120,
+   "age_days": 121,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -595,7 +595,7 @@
    "office_quote": "",
    "pay": "$360K \u2013 $380K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 120,
+   "age_days": 121,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -615,7 +615,7 @@
    "office_quote": "",
    "pay": "$300K \u2013 $345K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 120,
+   "age_days": 121,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -635,7 +635,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 120,
+   "age_days": 121,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -655,7 +655,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 120,
+   "age_days": 121,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -675,7 +675,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K",
    "posted": "2026-07-22",
-   "age_days": 134,
+   "age_days": 135,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -739,7 +739,7 @@
    "stale": true,
    "source": "Ashby",
    "score": 50,
-   "new": true
+   "new": false
   },
   {
    "id": "lv-pigment-6213a352-bd7c-415a-af75-e857f262311d",
@@ -785,7 +785,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 647
+   "open_roles": 648
   },
   {
    "company": "Attio",
@@ -833,7 +833,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 857
+   "open_roles": 856
   },
   {
    "company": "Datadog",
@@ -875,7 +875,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 372
+   "open_roles": 370
   },
   {
    "company": "Hex",
@@ -923,7 +923,7 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 431
+   "open_roles": 428
   },
   {
    "company": "Motive",
@@ -947,7 +947,7 @@
    "company": "Notion",
    "ats": "Ashby",
    "slug": "notion",
-   "open_roles": 178
+   "open_roles": 177
   },
   {
    "company": "Numeric",
@@ -1001,7 +1001,7 @@
    "company": "Plaid",
    "ats": "Ashby",
    "slug": "plaid",
-   "open_roles": 144
+   "open_roles": 145
   },
   {
    "company": "Ramp",
@@ -1073,7 +1073,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 760
+   "open_roles": 761
   },
   {
    "company": "Supabase",
