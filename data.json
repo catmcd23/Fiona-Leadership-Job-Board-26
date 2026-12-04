@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:08+00:00",
+ "updated": "2026-12-04T13:18+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -515,7 +515,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 101,
+   "age_days": 102,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -779,13 +779,13 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 164
+   "open_roles": 162
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 649
+   "open_roles": 651
   },
   {
    "company": "Attio",
@@ -839,7 +839,7 @@
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 387
+   "open_roles": 386
   },
   {
    "company": "Decagon",
@@ -857,7 +857,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 95
+   "open_roles": 94
   },
   {
    "company": "Figma",
@@ -893,7 +893,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 325
+   "open_roles": 323
   },
   {
    "company": "Linear",
@@ -905,7 +905,7 @@
    "company": "Lovable",
    "ats": "Ashby",
    "slug": "lovable",
-   "open_roles": 76
+   "open_roles": 75
   },
   {
    "company": "Mercury",
@@ -923,7 +923,7 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 428
+   "open_roles": 427
   },
   {
    "company": "Motive",
@@ -947,7 +947,7 @@
    "company": "Notion",
    "ats": "Ashby",
    "slug": "notion",
-   "open_roles": 177
+   "open_roles": 176
   },
   {
    "company": "Numeric",
@@ -959,7 +959,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 885
+   "open_roles": 886
   },
   {
    "company": "Palantir",
@@ -989,7 +989,7 @@
    "company": "Pigment",
    "ats": "Lever",
    "slug": "pigment",
-   "open_roles": 127
+   "open_roles": 126
   },
   {
    "company": "Pinecone",
@@ -1073,7 +1073,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 759
+   "open_roles": 758
   },
   {
    "company": "Supabase",
@@ -1091,7 +1091,7 @@
    "company": "Temporal",
    "ats": "Ashby",
    "slug": "temporal",
-   "open_roles": 95
+   "open_roles": 96
   },
   {
    "company": "Thera",
