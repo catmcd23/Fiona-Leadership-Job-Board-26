@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:16+00:00",
+ "updated": "2026-12-04T10:08+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -785,7 +785,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 647
+   "open_roles": 649
   },
   {
    "company": "Attio",
@@ -833,7 +833,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 854
+   "open_roles": 858
   },
   {
    "company": "Datadog",
@@ -893,7 +893,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 328
+   "open_roles": 325
   },
   {
    "company": "Linear",
@@ -959,7 +959,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 884
+   "open_roles": 885
   },
   {
    "company": "Palantir",
@@ -1073,13 +1073,13 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 761
+   "open_roles": 759
   },
   {
    "company": "Supabase",
    "ats": "Ashby",
    "slug": "supabase",
-   "open_roles": 83
+   "open_roles": 82
   },
   {
    "company": "Tabs",
