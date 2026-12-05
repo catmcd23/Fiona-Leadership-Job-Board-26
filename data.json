@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:18+00:00",
+ "updated": "2026-12-05T03:59+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -95,7 +95,7 @@
    "office_quote": "",
    "pay": "$276.5K \u2013 $367.5K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-11-25",
-   "age_days": 9,
+   "age_days": 10,
    "stale": false,
    "source": "Ashby",
    "score": 80,
@@ -635,7 +635,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K",
    "posted": "2026-07-22",
-   "age_days": 135,
+   "age_days": 136,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -745,7 +745,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 666
+   "open_roles": 667
   },
   {
    "company": "Attio",
@@ -793,7 +793,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 847
+   "open_roles": 846
   },
   {
    "company": "Datadog",
@@ -859,7 +859,7 @@
    "company": "Linear",
    "ats": "Ashby",
    "slug": "linear",
-   "open_roles": 31
+   "open_roles": 30
   },
   {
    "company": "Lovable",
