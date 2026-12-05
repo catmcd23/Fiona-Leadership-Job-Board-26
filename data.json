@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:59+00:00",
+ "updated": "2026-12-05T07:06+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -15,7 +15,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-12-01",
-   "age_days": 3,
+   "age_days": 4,
    "stale": false,
    "source": "Ashby",
    "score": 100,
@@ -55,7 +55,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office - Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-11",
-   "age_days": 22,
+   "age_days": 23,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -255,7 +255,7 @@
    "office_quote": "",
    "pay": "$310K\u2013$360K",
    "posted": "2026-10-23",
-   "age_days": 42,
+   "age_days": 43,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -455,7 +455,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-09-01",
-   "age_days": 94,
+   "age_days": 95,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -515,7 +515,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 121,
+   "age_days": 122,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -535,7 +535,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 121,
+   "age_days": 122,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -555,7 +555,7 @@
    "office_quote": "",
    "pay": "$360K \u2013 $380K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 121,
+   "age_days": 122,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -575,7 +575,7 @@
    "office_quote": "",
    "pay": "$300K \u2013 $345K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 121,
+   "age_days": 122,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -595,7 +595,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 121,
+   "age_days": 122,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -615,7 +615,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 121,
+   "age_days": 122,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -745,7 +745,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 667
+   "open_roles": 668
   },
   {
    "company": "Attio",
@@ -793,7 +793,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 846
+   "open_roles": 847
   },
   {
    "company": "Datadog",
@@ -883,7 +883,7 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 433
+   "open_roles": 432
   },
   {
    "company": "Motive",
