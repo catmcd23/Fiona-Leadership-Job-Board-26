@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:52+00:00",
+ "updated": "2026-12-05T01:18+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -82,26 +82,6 @@
    "new": false
   },
   {
-   "id": "ab-writer-df418494-25a9-4516-ad3a-2e69041c6921",
-   "company": "Writer",
-   "status": "",
-   "title": "Director, sales enablement",
-   "url": "https://jobs.ashbyhq.com/WRITER/df418494-25a9-4516-ad3a-2e69041c6921",
-   "category": "Director of Sales",
-   "location": "San Francisco, CA / Chicago, IL / Seattle, WA / New York City, NY / Austin, TX",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$198K \u2013 $258.8K \u2022 Offers Equity \u2022 Multiple Ranges",
-   "posted": "2026-11-03",
-   "age_days": 30,
-   "stale": false,
-   "source": "Ashby",
-   "score": 90,
-   "new": false
-  },
-  {
    "id": "ab-openai-c58aecd7-b306-4c06-9648-8090d0a93217",
    "company": "OpenAI",
    "status": "",
@@ -135,29 +115,9 @@
    "office_quote": "Decagon is a fully in person company based in our Boston office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-11-23",
-   "age_days": 10,
+   "age_days": 11,
    "stale": false,
    "source": "Ashby",
-   "score": 80,
-   "new": false
-  },
-  {
-   "id": "gh-samsara-8353780",
-   "company": "Samsara",
-   "status": "",
-   "title": "AVP, Federal Sales",
-   "url": "https://www.samsara.com/company/careers/roles/8353780?gh_jid=8353780",
-   "category": "VP of Sales",
-   "location": "Remote - US",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
-   "pay": "$440K\u2013$550K",
-   "posted": "2026-11-13",
-   "age_days": 20,
-   "stale": false,
-   "source": "Greenhouse",
    "score": 80,
    "new": false
   },
@@ -202,6 +162,26 @@
    "new": false
   },
   {
+   "id": "gh-samsara-8353780",
+   "company": "Samsara",
+   "status": "",
+   "title": "AVP, Federal Sales",
+   "url": "https://www.samsara.com/company/careers/roles/8353780?gh_jid=8353780",
+   "category": "VP of Sales",
+   "location": "Remote - US",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
+   "pay": "$440K\u2013$550K",
+   "posted": "2026-11-13",
+   "age_days": 21,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
    "id": "gh-datadog-8368886",
    "company": "Datadog",
    "status": "",
@@ -238,6 +218,26 @@
    "age_days": 31,
    "stale": false,
    "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "ab-writer-df418494-25a9-4516-ad3a-2e69041c6921",
+   "company": "Writer",
+   "status": "",
+   "title": "Director, sales enablement",
+   "url": "https://jobs.ashbyhq.com/WRITER/df418494-25a9-4516-ad3a-2e69041c6921",
+   "category": "Director of Sales",
+   "location": "San Francisco, CA / Chicago, IL / Seattle, WA / New York City, NY / Austin, TX",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$198K \u2013 $258.8K \u2022 Offers Equity \u2022 Multiple Ranges",
+   "posted": "2026-11-03",
+   "age_days": 31,
+   "stale": false,
+   "source": "Ashby",
    "score": 80,
    "new": false
   },
@@ -655,7 +655,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-07-10",
-   "age_days": 146,
+   "age_days": 147,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -675,7 +675,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-07-10",
-   "age_days": 146,
+   "age_days": 147,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -695,7 +695,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-01-16",
-   "age_days": 321,
+   "age_days": 322,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -739,13 +739,13 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 162
+   "open_roles": 165
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 659
+   "open_roles": 666
   },
   {
    "company": "Attio",
@@ -757,7 +757,7 @@
    "company": "Baseten",
    "ats": "Ashby",
    "slug": "baseten",
-   "open_roles": 111
+   "open_roles": 113
   },
   {
    "company": "Brex",
@@ -787,25 +787,25 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 114
+   "open_roles": 113
   },
   {
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 848
+   "open_roles": 847
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 391
+   "open_roles": 392
   },
   {
    "company": "Decagon",
    "ats": "Ashby",
    "slug": "decagon",
-   "open_roles": 91
+   "open_roles": 90
   },
   {
    "company": "Drata",
@@ -823,7 +823,7 @@
    "company": "Figma",
    "ats": "Greenhouse",
    "slug": "figma",
-   "open_roles": 135
+   "open_roles": 132
   },
   {
    "company": "Glean",
@@ -835,7 +835,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 366
+   "open_roles": 367
   },
   {
    "company": "Hex",
@@ -883,7 +883,7 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 432
+   "open_roles": 433
   },
   {
    "company": "Motive",
@@ -895,7 +895,7 @@
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 232
+   "open_roles": 233
   },
   {
    "company": "Nooks",
@@ -907,7 +907,7 @@
    "company": "Notion",
    "ats": "Ashby",
    "slug": "notion",
-   "open_roles": 176
+   "open_roles": 177
   },
   {
    "company": "Numeric",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 883
+   "open_roles": 884
   },
   {
    "company": "Palantir",
@@ -967,7 +967,7 @@
    "company": "Ramp",
    "ats": "Ashby",
    "slug": "ramp",
-   "open_roles": 178
+   "open_roles": 185
   },
   {
    "company": "Replit",
@@ -997,7 +997,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 299
+   "open_roles": 298
   },
   {
    "company": "Sardine",
@@ -1009,7 +1009,7 @@
    "company": "Scale AI",
    "ats": "Greenhouse",
    "slug": "scaleai",
-   "open_roles": 161
+   "open_roles": 160
   },
   {
    "company": "Sierra",
@@ -1027,7 +1027,7 @@
    "company": "Spade",
    "ats": "Ashby",
    "slug": "spade",
-   "open_roles": 10
+   "open_roles": 9
   },
   {
    "company": "Stripe",
@@ -1075,7 +1075,7 @@
    "company": "Vercel",
    "ats": "Greenhouse",
    "slug": "vercel",
-   "open_roles": 82
+   "open_roles": 81
   },
   {
    "company": "Writer",
