@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:44+00:00",
+ "updated": "2026-12-05T18:49+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -75,7 +75,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-09",
-   "age_days": 25,
+   "age_days": 26,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -202,26 +202,6 @@
    "new": false
   },
   {
-   "id": "gh-brex-8928812002",
-   "company": "Brex",
-   "status": "",
-   "title": "Senior Director, Client Sales",
-   "url": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
-   "category": "Director of Sales",
-   "location": "New York, New York, United States",
-   "tag": "NYC",
-   "office_days": 3,
-   "office": "3 days",
-   "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
-   "pay": "$316K\u2013$395K",
-   "posted": "2026-11-03",
-   "age_days": 31,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "ab-writer-df418494-25a9-4516-ad3a-2e69041c6921",
    "company": "Writer",
    "status": "",
@@ -238,6 +218,26 @@
    "age_days": 31,
    "stale": false,
    "source": "Ashby",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "gh-brex-8928812002",
+   "company": "Brex",
+   "status": "",
+   "title": "Senior Director, Client Sales",
+   "url": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
+   "category": "Director of Sales",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": 3,
+   "office": "3 days",
+   "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
+   "pay": "$316K\u2013$395K",
+   "posted": "2026-11-03",
+   "age_days": 32,
+   "stale": false,
+   "source": "Greenhouse",
    "score": 80,
    "new": false
   },
@@ -275,7 +275,7 @@
    "office_quote": "",
    "pay": "$340K \u2022 Offers Equity \u2022 OTE 50/50",
    "posted": "2026-10-07",
-   "age_days": 58,
+   "age_days": 59,
    "stale": false,
    "source": "Ashby",
    "score": 80,
@@ -355,7 +355,7 @@
    "office_quote": "",
    "pay": "$212K\u2013$270K",
    "posted": "2026-10-08",
-   "age_days": 57,
+   "age_days": 58,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -375,7 +375,7 @@
    "office_quote": "",
    "pay": "$212K\u2013$270K",
    "posted": "2026-10-08",
-   "age_days": 57,
+   "age_days": 58,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -395,7 +395,7 @@
    "office_quote": "",
    "pay": "$340K \u2022 Offers Equity \u2022 OTE 50/50",
    "posted": "2026-10-07",
-   "age_days": 58,
+   "age_days": 59,
    "stale": false,
    "source": "Ashby",
    "score": 70,
@@ -415,7 +415,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-09-15",
-   "age_days": 80,
+   "age_days": 81,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -495,7 +495,7 @@
    "office_quote": "Decagon is a fully in person company based in our New York office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-20",
-   "age_days": 106,
+   "age_days": 107,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -745,7 +745,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 668
+   "open_roles": 667
   },
   {
    "company": "Attio",
@@ -763,7 +763,7 @@
    "company": "Brex",
    "ats": "Greenhouse",
    "slug": "brex",
-   "open_roles": 262
+   "open_roles": 260
   },
   {
    "company": "Campfire",
@@ -835,7 +835,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 367
+   "open_roles": 366
   },
   {
    "company": "Hex",
@@ -997,7 +997,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 295
+   "open_roles": 291
   },
   {
    "company": "Sardine",
