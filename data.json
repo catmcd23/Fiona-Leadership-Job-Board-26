@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:02+00:00",
+ "updated": "2026-12-06T03:57+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -95,7 +95,7 @@
    "office_quote": "",
    "pay": "$276.5K \u2013 $367.5K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-11-25",
-   "age_days": 10,
+   "age_days": 11,
    "stale": false,
    "source": "Ashby",
    "score": 80,
@@ -635,7 +635,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K",
    "posted": "2026-07-22",
-   "age_days": 136,
+   "age_days": 137,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -793,7 +793,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 847
+   "open_roles": 846
   },
   {
    "company": "Datadog",
@@ -997,7 +997,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 292
+   "open_roles": 291
   },
   {
    "company": "Sardine",
