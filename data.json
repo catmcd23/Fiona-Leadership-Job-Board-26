@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:48+00:00",
+ "updated": "2026-12-06T21:46+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -35,7 +35,7 @@
    "office_quote": "",
    "pay": "$275K\u2013$350K",
    "posted": "2026-11-25",
-   "age_days": 10,
+   "age_days": 11,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -122,6 +122,26 @@
    "new": false
   },
   {
+   "id": "gh-samsara-8353780",
+   "company": "Samsara",
+   "status": "",
+   "title": "AVP, Federal Sales",
+   "url": "https://www.samsara.com/company/careers/roles/8353780?gh_jid=8353780",
+   "category": "VP of Sales",
+   "location": "Remote - US",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
+   "pay": "$440K\u2013$550K",
+   "posted": "2026-11-13",
+   "age_days": 22,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
    "id": "gh-stripe-8382002",
    "company": "Stripe",
    "status": "",
@@ -135,7 +155,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-13",
-   "age_days": 22,
+   "age_days": 23,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -155,27 +175,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-13",
-   "age_days": 22,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
-   "id": "gh-samsara-8353780",
-   "company": "Samsara",
-   "status": "",
-   "title": "AVP, Federal Sales",
-   "url": "https://www.samsara.com/company/careers/roles/8353780?gh_jid=8353780",
-   "category": "VP of Sales",
-   "location": "Remote - US",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
-   "pay": "$440K\u2013$550K",
-   "posted": "2026-11-13",
-   "age_days": 22,
+   "age_days": 23,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -295,7 +295,7 @@
    "office_quote": "",
    "pay": "$318K\u2013$425K",
    "posted": "2026-09-08",
-   "age_days": 88,
+   "age_days": 89,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -335,7 +335,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-10-21",
-   "age_days": 45,
+   "age_days": 46,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -435,7 +435,7 @@
    "office_quote": "",
    "pay": "$236K\u2013$315K",
    "posted": "2026-09-02",
-   "age_days": 94,
+   "age_days": 95,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -715,7 +715,7 @@
    "office_quote": "",
    "pay": "$370K\u2013$390K",
    "posted": "2026-01-23",
-   "age_days": 316,
+   "age_days": 317,
    "stale": true,
    "source": "Lever",
    "score": 40,
@@ -745,7 +745,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 667
+   "open_roles": 666
   },
   {
    "company": "Attio",
@@ -835,7 +835,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 366
+   "open_roles": 367
   },
   {
    "company": "Hex",
@@ -979,7 +979,7 @@
    "company": "Rho",
    "ats": "Ashby",
    "slug": "rho",
-   "open_roles": 49
+   "open_roles": 48
   },
   {
    "company": "Rillet",
