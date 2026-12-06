@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:55+00:00",
+ "updated": "2026-12-06T15:45+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -195,7 +195,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 24,
+   "age_days": 25,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -315,7 +315,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 33,
+   "age_days": 34,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -997,7 +997,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 291
+   "open_roles": 292
   },
   {
    "company": "Sardine",
