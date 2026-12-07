@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:34+00:00",
+ "updated": "2026-12-07T10:17+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -745,7 +745,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 665
+   "open_roles": 668
   },
   {
    "company": "Attio",
@@ -799,7 +799,7 @@
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 390
+   "open_roles": 391
   },
   {
    "company": "Decagon",
@@ -817,7 +817,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 94
+   "open_roles": 93
   },
   {
    "company": "Figma",
@@ -853,7 +853,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 321
+   "open_roles": 323
   },
   {
    "company": "Linear",
@@ -865,7 +865,7 @@
    "company": "Lovable",
    "ats": "Ashby",
    "slug": "lovable",
-   "open_roles": 72
+   "open_roles": 73
   },
   {
    "company": "Mercury",
@@ -883,7 +883,7 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 431
+   "open_roles": 433
   },
   {
    "company": "Motive",
@@ -907,7 +907,7 @@
    "company": "Notion",
    "ats": "Ashby",
    "slug": "notion",
-   "open_roles": 178
+   "open_roles": 177
   },
   {
    "company": "Numeric",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 884
+   "open_roles": 886
   },
   {
    "company": "Palantir",
@@ -1015,7 +1015,7 @@
    "company": "Sierra",
    "ats": "Ashby",
    "slug": "sierra",
-   "open_roles": 201
+   "open_roles": 200
   },
   {
    "company": "Sigma Computing",
@@ -1033,7 +1033,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 753
+   "open_roles": 751
   },
   {
    "company": "Supabase",
