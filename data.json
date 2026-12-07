@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:13+00:00",
+ "updated": "2026-12-07T16:06+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -195,7 +195,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 25,
+   "age_days": 26,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -315,27 +315,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 34,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "gh-gomotive-8906828002",
-   "company": "Motive",
-   "status": "",
-   "title": "Regional Vice President, Strategic East Sales",
-   "url": "https://job-boards.greenhouse.io/gomotive/jobs/8906828002",
-   "category": "VP of Sales",
-   "location": "United States - Remote",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-10-21",
-   "age_days": 46,
+   "age_days": 35,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -713,7 +693,7 @@
    "office_days": 0,
    "office": "Remote",
    "office_quote": "",
-   "pay": "$370K\u2013$390K",
+   "pay": "$390K\u2013$400K",
    "posted": "2026-01-23",
    "age_days": 317,
    "stale": true,
@@ -739,19 +719,19 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 166
+   "open_roles": 167
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 671
+   "open_roles": 674
   },
   {
    "company": "Attio",
    "ats": "Ashby",
    "slug": "attio",
-   "open_roles": 23
+   "open_roles": 25
   },
   {
    "company": "Baseten",
@@ -763,7 +743,7 @@
    "company": "Brex",
    "ats": "Greenhouse",
    "slug": "brex",
-   "open_roles": 258
+   "open_roles": 259
   },
   {
    "company": "Campfire",
@@ -793,13 +773,13 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 840
+   "open_roles": 838
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 390
+   "open_roles": 388
   },
   {
    "company": "Decagon",
@@ -823,7 +803,7 @@
    "company": "Figma",
    "ats": "Greenhouse",
    "slug": "figma",
-   "open_roles": 131
+   "open_roles": 132
   },
   {
    "company": "Glean",
@@ -835,7 +815,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 368
+   "open_roles": 366
   },
   {
    "company": "Hex",
@@ -847,7 +827,7 @@
    "company": "Kombo",
    "ats": "Ashby",
    "slug": "kombo",
-   "open_roles": 20
+   "open_roles": 21
   },
   {
    "company": "Legora",
@@ -889,13 +869,13 @@
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 187
+   "open_roles": 186
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 233
+   "open_roles": 232
   },
   {
    "company": "Nooks",
@@ -907,7 +887,7 @@
    "company": "Notion",
    "ats": "Ashby",
    "slug": "notion",
-   "open_roles": 177
+   "open_roles": 176
   },
   {
    "company": "Numeric",
@@ -919,7 +899,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 887
+   "open_roles": 884
   },
   {
    "company": "Palantir",
@@ -997,19 +977,19 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 301
+   "open_roles": 302
   },
   {
    "company": "Sardine",
    "ats": "Ashby",
    "slug": "sardine",
-   "open_roles": 39
+   "open_roles": 38
   },
   {
    "company": "Scale AI",
    "ats": "Greenhouse",
    "slug": "scaleai",
-   "open_roles": 160
+   "open_roles": 159
   },
   {
    "company": "Sierra",
@@ -1033,13 +1013,13 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 749
+   "open_roles": 747
   },
   {
    "company": "Supabase",
    "ats": "Ashby",
    "slug": "supabase",
-   "open_roles": 83
+   "open_roles": 82
   },
   {
    "company": "Tabs",
