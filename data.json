@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:46+00:00",
+ "updated": "2026-12-07T01:05+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -115,29 +115,9 @@
    "office_quote": "Decagon is a fully in person company based in our Boston office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-11-23",
-   "age_days": 12,
+   "age_days": 13,
    "stale": false,
    "source": "Ashby",
-   "score": 80,
-   "new": false
-  },
-  {
-   "id": "gh-samsara-8353780",
-   "company": "Samsara",
-   "status": "",
-   "title": "AVP, Federal Sales",
-   "url": "https://www.samsara.com/company/careers/roles/8353780?gh_jid=8353780",
-   "category": "VP of Sales",
-   "location": "Remote - US",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
-   "pay": "$440K\u2013$550K",
-   "posted": "2026-11-13",
-   "age_days": 22,
-   "stale": false,
-   "source": "Greenhouse",
    "score": 80,
    "new": false
   },
@@ -182,6 +162,26 @@
    "new": false
   },
   {
+   "id": "gh-samsara-8353780",
+   "company": "Samsara",
+   "status": "",
+   "title": "AVP, Federal Sales",
+   "url": "https://www.samsara.com/company/careers/roles/8353780?gh_jid=8353780",
+   "category": "VP of Sales",
+   "location": "Remote - US",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
+   "pay": "$440K\u2013$550K",
+   "posted": "2026-11-13",
+   "age_days": 23,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
    "id": "gh-datadog-8368886",
    "company": "Datadog",
    "status": "",
@@ -202,26 +202,6 @@
    "new": false
   },
   {
-   "id": "ab-writer-df418494-25a9-4516-ad3a-2e69041c6921",
-   "company": "Writer",
-   "status": "",
-   "title": "Director, sales enablement",
-   "url": "https://jobs.ashbyhq.com/WRITER/df418494-25a9-4516-ad3a-2e69041c6921",
-   "category": "Director of Sales",
-   "location": "San Francisco, CA / Chicago, IL / Seattle, WA / New York City, NY / Austin, TX",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$198K \u2013 $258.8K \u2022 Offers Equity \u2022 Multiple Ranges",
-   "posted": "2026-11-03",
-   "age_days": 32,
-   "stale": false,
-   "source": "Ashby",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "gh-brex-8928812002",
    "company": "Brex",
    "status": "",
@@ -238,6 +218,26 @@
    "age_days": 33,
    "stale": false,
    "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "ab-writer-df418494-25a9-4516-ad3a-2e69041c6921",
+   "company": "Writer",
+   "status": "",
+   "title": "Director, sales enablement",
+   "url": "https://jobs.ashbyhq.com/WRITER/df418494-25a9-4516-ad3a-2e69041c6921",
+   "category": "Director of Sales",
+   "location": "San Francisco, CA / Chicago, IL / Seattle, WA / New York City, NY / Austin, TX",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$198K \u2013 $258.8K \u2022 Offers Equity \u2022 Multiple Ranges",
+   "posted": "2026-11-03",
+   "age_days": 33,
+   "stale": false,
+   "source": "Ashby",
    "score": 80,
    "new": false
   },
@@ -655,7 +655,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-07-10",
-   "age_days": 148,
+   "age_days": 149,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -675,7 +675,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-07-10",
-   "age_days": 148,
+   "age_days": 149,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -695,7 +695,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-01-16",
-   "age_days": 323,
+   "age_days": 324,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -835,7 +835,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 367
+   "open_roles": 368
   },
   {
    "company": "Hex",
@@ -853,7 +853,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 322
+   "open_roles": 321
   },
   {
    "company": "Linear",
@@ -973,7 +973,7 @@
    "company": "Replit",
    "ats": "Ashby",
    "slug": "replit",
-   "open_roles": 38
+   "open_roles": 37
   },
   {
    "company": "Rho",
@@ -997,7 +997,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 298
+   "open_roles": 299
   },
   {
    "company": "Sardine",
@@ -1015,7 +1015,7 @@
    "company": "Sierra",
    "ats": "Ashby",
    "slug": "sierra",
-   "open_roles": 203
+   "open_roles": 201
   },
   {
    "company": "Sigma Computing",
@@ -1033,7 +1033,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 750
+   "open_roles": 751
   },
   {
    "company": "Supabase",
