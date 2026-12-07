@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:17+00:00",
+ "updated": "2026-12-07T13:13+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -475,7 +475,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 104,
+   "age_days": 105,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -739,13 +739,13 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 165
+   "open_roles": 166
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 668
+   "open_roles": 671
   },
   {
    "company": "Attio",
@@ -793,13 +793,13 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 844
+   "open_roles": 840
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 391
+   "open_roles": 390
   },
   {
    "company": "Decagon",
@@ -817,13 +817,13 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 93
+   "open_roles": 92
   },
   {
    "company": "Figma",
    "ats": "Greenhouse",
    "slug": "figma",
-   "open_roles": 132
+   "open_roles": 131
   },
   {
    "company": "Glean",
@@ -883,7 +883,7 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 433
+   "open_roles": 429
   },
   {
    "company": "Motive",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 886
+   "open_roles": 887
   },
   {
    "company": "Palantir",
@@ -949,7 +949,7 @@
    "company": "Pigment",
    "ats": "Lever",
    "slug": "pigment",
-   "open_roles": 124
+   "open_roles": 125
   },
   {
    "company": "Pinecone",
@@ -997,7 +997,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 299
+   "open_roles": 301
   },
   {
    "company": "Sardine",
@@ -1033,7 +1033,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 751
+   "open_roles": 749
   },
   {
    "company": "Supabase",
