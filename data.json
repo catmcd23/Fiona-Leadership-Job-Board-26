@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:05+00:00",
+ "updated": "2026-12-07T04:08+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -95,7 +95,7 @@
    "office_quote": "",
    "pay": "$276.5K \u2013 $367.5K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-11-25",
-   "age_days": 11,
+   "age_days": 12,
    "stale": false,
    "source": "Ashby",
    "score": 80,
@@ -635,7 +635,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K",
    "posted": "2026-07-22",
-   "age_days": 137,
+   "age_days": 138,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -757,7 +757,7 @@
    "company": "Baseten",
    "ats": "Ashby",
    "slug": "baseten",
-   "open_roles": 113
+   "open_roles": 114
   },
   {
    "company": "Brex",
@@ -787,19 +787,19 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 113
+   "open_roles": 112
   },
   {
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 845
+   "open_roles": 846
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 392
+   "open_roles": 391
   },
   {
    "company": "Decagon",
@@ -835,7 +835,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 368
+   "open_roles": 369
   },
   {
    "company": "Hex",
@@ -889,7 +889,7 @@
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 188
+   "open_roles": 187
   },
   {
    "company": "Navan",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 884
+   "open_roles": 883
   },
   {
    "company": "Palantir",
@@ -973,7 +973,7 @@
    "company": "Replit",
    "ats": "Ashby",
    "slug": "replit",
-   "open_roles": 37
+   "open_roles": 36
   },
   {
    "company": "Rho",
@@ -1033,7 +1033,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 751
+   "open_roles": 750
   },
   {
    "company": "Supabase",
