@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:06+00:00",
+ "updated": "2026-12-07T21:58+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -35,7 +35,7 @@
    "office_quote": "",
    "pay": "$275K\u2013$350K",
    "posted": "2026-11-25",
-   "age_days": 11,
+   "age_days": 12,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -122,6 +122,26 @@
    "new": false
   },
   {
+   "id": "gh-samsara-8353780",
+   "company": "Samsara",
+   "status": "",
+   "title": "AVP, Federal Sales",
+   "url": "https://www.samsara.com/company/careers/roles/8353780?gh_jid=8353780",
+   "category": "VP of Sales",
+   "location": "Remote - US",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
+   "pay": "$440K\u2013$550K",
+   "posted": "2026-11-13",
+   "age_days": 23,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
    "id": "gh-stripe-8382002",
    "company": "Stripe",
    "status": "",
@@ -135,7 +155,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-13",
-   "age_days": 23,
+   "age_days": 24,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -155,27 +175,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-13",
-   "age_days": 23,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
-   "id": "gh-samsara-8353780",
-   "company": "Samsara",
-   "status": "",
-   "title": "AVP, Federal Sales",
-   "url": "https://www.samsara.com/company/careers/roles/8353780?gh_jid=8353780",
-   "category": "VP of Sales",
-   "location": "Remote - US",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
-   "pay": "$440K\u2013$550K",
-   "posted": "2026-11-13",
-   "age_days": 23,
+   "age_days": 24,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -262,26 +262,6 @@
    "new": false
   },
   {
-   "id": "ab-harvey-d0df031e-23f4-439e-9255-b72e01c04563",
-   "company": "Harvey",
-   "status": "",
-   "title": "Head of SMB Sales, AMER",
-   "url": "https://jobs.ashbyhq.com/harvey/d0df031e-23f4-439e-9255-b72e01c04563",
-   "category": "Head of Sales",
-   "location": "New York",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Not stated",
-   "office_quote": "",
-   "pay": "$340K \u2022 Offers Equity \u2022 OTE 50/50",
-   "posted": "2026-10-07",
-   "age_days": 61,
-   "stale": false,
-   "source": "Ashby",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "gh-tripactions-8180506",
    "company": "Navan",
    "status": "",
@@ -362,26 +342,6 @@
    "new": false
   },
   {
-   "id": "ab-harvey-44788e27-425a-4946-b78a-0789a8dd0932",
-   "company": "Harvey",
-   "status": "",
-   "title": "Head of SMB Sales, AMER",
-   "url": "https://jobs.ashbyhq.com/harvey/44788e27-425a-4946-b78a-0789a8dd0932",
-   "category": "Head of Sales",
-   "location": "Chicago",
-   "tag": "Remote",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$340K \u2022 Offers Equity \u2022 OTE 50/50",
-   "posted": "2026-10-07",
-   "age_days": 61,
-   "stale": false,
-   "source": "Ashby",
-   "score": 70,
-   "new": false
-  },
-  {
    "id": "gh-gomotive-8811243002",
    "company": "Motive",
    "status": "",
@@ -415,7 +375,7 @@
    "office_quote": "",
    "pay": "$236K\u2013$315K",
    "posted": "2026-09-02",
-   "age_days": 95,
+   "age_days": 96,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -695,7 +655,7 @@
    "office_quote": "",
    "pay": "$390K\u2013$400K",
    "posted": "2026-01-23",
-   "age_days": 317,
+   "age_days": 318,
    "stale": true,
    "source": "Lever",
    "score": 40,
@@ -725,7 +685,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 670
+   "open_roles": 674
   },
   {
    "company": "Attio",
@@ -767,13 +727,13 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 111
+   "open_roles": 112
   },
   {
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 839
+   "open_roles": 838
   },
   {
    "company": "Datadog",
@@ -785,7 +745,7 @@
    "company": "Decagon",
    "ats": "Ashby",
    "slug": "decagon",
-   "open_roles": 92
+   "open_roles": 90
   },
   {
    "company": "Drata",
@@ -797,7 +757,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 91
+   "open_roles": 92
   },
   {
    "company": "Figma",
@@ -815,7 +775,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 364
+   "open_roles": 357
   },
   {
    "company": "Hex",
@@ -839,7 +799,7 @@
    "company": "Linear",
    "ats": "Ashby",
    "slug": "linear",
-   "open_roles": 30
+   "open_roles": 31
   },
   {
    "company": "Lovable",
@@ -851,7 +811,7 @@
    "company": "Mercury",
    "ats": "Greenhouse",
    "slug": "mercury",
-   "open_roles": 66
+   "open_roles": 65
   },
   {
    "company": "Modern Treasury",
@@ -863,19 +823,19 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 430
+   "open_roles": 433
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 187
+   "open_roles": 185
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 235
+   "open_roles": 237
   },
   {
    "company": "Nooks",
@@ -887,7 +847,7 @@
    "company": "Notion",
    "ats": "Ashby",
    "slug": "notion",
-   "open_roles": 174
+   "open_roles": 173
   },
   {
    "company": "Numeric",
@@ -899,7 +859,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 883
+   "open_roles": 887
   },
   {
    "company": "Palantir",
@@ -911,13 +871,13 @@
    "company": "Partiful",
    "ats": "Ashby",
    "slug": "partiful",
-   "open_roles": 11
+   "open_roles": 12
   },
   {
    "company": "Perplexity",
    "ats": "Ashby",
    "slug": "perplexity",
-   "open_roles": 142
+   "open_roles": 143
   },
   {
    "company": "Persona",
@@ -947,25 +907,25 @@
    "company": "Ramp",
    "ats": "Ashby",
    "slug": "ramp",
-   "open_roles": 184
+   "open_roles": 185
   },
   {
    "company": "Replit",
    "ats": "Ashby",
    "slug": "replit",
-   "open_roles": 36
+   "open_roles": 37
   },
   {
    "company": "Rho",
    "ats": "Ashby",
    "slug": "rho",
-   "open_roles": 48
+   "open_roles": 45
   },
   {
    "company": "Rillet",
    "ats": "Ashby",
    "slug": "rillet",
-   "open_roles": 43
+   "open_roles": 44
   },
   {
    "company": "Rogo",
@@ -1007,13 +967,13 @@
    "company": "Spade",
    "ats": "Ashby",
    "slug": "spade",
-   "open_roles": 10
+   "open_roles": 9
   },
   {
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 743
+   "open_roles": 747
   },
   {
    "company": "Supabase",
@@ -1025,13 +985,13 @@
    "company": "Tabs",
    "ats": "Ashby",
    "slug": "tabs",
-   "open_roles": 22
+   "open_roles": 23
   },
   {
    "company": "Temporal",
    "ats": "Ashby",
    "slug": "temporal",
-   "open_roles": 99
+   "open_roles": 98
   },
   {
    "company": "Thera",
@@ -1049,7 +1009,7 @@
    "company": "Vanta",
    "ats": "Ashby",
    "slug": "vanta",
-   "open_roles": 55
+   "open_roles": 54
   },
   {
    "company": "Vercel",
