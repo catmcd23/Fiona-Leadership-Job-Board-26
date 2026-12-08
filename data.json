@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:15+00:00",
+ "updated": "2026-12-08T10:09+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -823,19 +823,19 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 436
+   "open_roles": 434
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 182
+   "open_roles": 183
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 236
+   "open_roles": 235
   },
   {
    "company": "Nooks",
@@ -865,7 +865,7 @@
    "company": "Palantir",
    "ats": "Lever",
    "slug": "palantir",
-   "open_roles": 302
+   "open_roles": 303
   },
   {
    "company": "Partiful",
@@ -937,7 +937,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 310
+   "open_roles": 305
   },
   {
    "company": "Sardine",
@@ -973,7 +973,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 741
+   "open_roles": 739
   },
   {
    "company": "Supabase",
