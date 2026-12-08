@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:15+00:00",
+ "updated": "2026-12-08T16:02+00:00",
  "postings": [
   {
    "id": "ab-sierra-c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
@@ -195,7 +195,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 26,
+   "age_days": 27,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -262,6 +262,46 @@
    "new": false
   },
   {
+   "id": "gh-alphasense-8870248002",
+   "company": "AlphaSense",
+   "status": "",
+   "title": "Director, Corporate Sales",
+   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8870248002",
+   "category": "Director of Sales",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-10-08",
+   "age_days": 60,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "gh-alphasense-8875557002",
+   "company": "AlphaSense",
+   "status": "",
+   "title": "Director, Corporate Strategic Sales",
+   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8875557002",
+   "category": "Director of Sales",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$170K\u2013$215K",
+   "posted": "2026-10-08",
+   "age_days": 60,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
    "id": "gh-tripactions-8180506",
    "company": "Navan",
    "status": "",
@@ -295,51 +335,31 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 35,
+   "age_days": 36,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
    "new": false
   },
   {
-   "id": "gh-alphasense-8870248002",
+   "id": "gh-alphasense-8878687002",
    "company": "AlphaSense",
    "status": "",
-   "title": "Senior Director, Corporate Sales",
-   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8870248002",
+   "title": "Director, Corporate Sales - Consulting",
+   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8878687002",
    "category": "Director of Sales",
    "location": "Remote - United States",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
    "office_quote": "",
-   "pay": "$212K\u2013$270K",
-   "posted": "2026-10-08",
-   "age_days": 60,
+   "pay": "$170K\u2013$215K",
+   "posted": "2026-10-15",
+   "age_days": 53,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
-   "new": false
-  },
-  {
-   "id": "gh-alphasense-8875557002",
-   "company": "AlphaSense",
-   "status": "",
-   "title": "Senior Director, Corporate Strategic Sales",
-   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8875557002",
-   "category": "Director of Sales",
-   "location": "Remote - United States",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "$212K\u2013$270K",
-   "posted": "2026-10-08",
-   "age_days": 60,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 70,
-   "new": false
+   "new": true
   },
   {
    "id": "gh-gomotive-8811243002",
@@ -679,13 +699,13 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 167
+   "open_roles": 168
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 680
+   "open_roles": 679
   },
   {
    "company": "Attio",
@@ -727,19 +747,19 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 111
+   "open_roles": 110
   },
   {
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 832
+   "open_roles": 826
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 391
+   "open_roles": 392
   },
   {
    "company": "Decagon",
@@ -757,7 +777,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 91
+   "open_roles": 92
   },
   {
    "company": "Figma",
@@ -775,7 +795,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 356
+   "open_roles": 355
   },
   {
    "company": "Hex",
@@ -793,7 +813,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 328
+   "open_roles": 329
   },
   {
    "company": "Linear",
@@ -805,7 +825,7 @@
    "company": "Lovable",
    "ats": "Ashby",
    "slug": "lovable",
-   "open_roles": 74
+   "open_roles": 76
   },
   {
    "company": "Mercury",
@@ -829,13 +849,13 @@
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 183
+   "open_roles": 182
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 235
+   "open_roles": 234
   },
   {
    "company": "Nooks",
@@ -859,7 +879,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 885
+   "open_roles": 886
   },
   {
    "company": "Palantir",
@@ -901,13 +921,13 @@
    "company": "Plaid",
    "ats": "Ashby",
    "slug": "plaid",
-   "open_roles": 142
+   "open_roles": 143
   },
   {
    "company": "Ramp",
    "ats": "Ashby",
    "slug": "ramp",
-   "open_roles": 185
+   "open_roles": 183
   },
   {
    "company": "Replit",
@@ -931,19 +951,19 @@
    "company": "Rogo",
    "ats": "Ashby",
    "slug": "rogo",
-   "open_roles": 108
+   "open_roles": 107
   },
   {
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 305
+   "open_roles": 308
   },
   {
    "company": "Sardine",
    "ats": "Ashby",
    "slug": "sardine",
-   "open_roles": 37
+   "open_roles": 35
   },
   {
    "company": "Scale AI",
@@ -985,7 +1005,7 @@
    "company": "Tabs",
    "ats": "Ashby",
    "slug": "tabs",
-   "open_roles": 23
+   "open_roles": 25
   },
   {
    "company": "Temporal",
