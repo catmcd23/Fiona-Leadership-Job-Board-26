@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:16+00:00",
+ "updated": "2026-12-09T04:28+00:00",
  "postings": [
   {
    "id": "gh-datadog-8372066",
@@ -115,7 +115,7 @@
    "office_quote": "",
    "pay": "$276.5K \u2013 $367.5K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-11-25",
-   "age_days": 13,
+   "age_days": 14,
    "stale": false,
    "source": "Ashby",
    "score": 80,
@@ -275,7 +275,7 @@
    "office_quote": "",
    "pay": "$310K\u2013$360K",
    "posted": "2026-10-23",
-   "age_days": 46,
+   "age_days": 47,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -455,7 +455,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-09-01",
-   "age_days": 98,
+   "age_days": 99,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -515,7 +515,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 125,
+   "age_days": 126,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -535,7 +535,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 125,
+   "age_days": 126,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -555,7 +555,7 @@
    "office_quote": "",
    "pay": "$360K \u2013 $380K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 125,
+   "age_days": 126,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -575,7 +575,7 @@
    "office_quote": "",
    "pay": "$300K \u2013 $345K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 125,
+   "age_days": 126,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -595,7 +595,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 125,
+   "age_days": 126,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -615,7 +615,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 125,
+   "age_days": 126,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -635,7 +635,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K",
    "posted": "2026-07-22",
-   "age_days": 139,
+   "age_days": 140,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -745,7 +745,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 679
+   "open_roles": 681
   },
   {
    "company": "Attio",
@@ -793,13 +793,13 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 818
+   "open_roles": 819
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 394
+   "open_roles": 396
   },
   {
    "company": "Decagon",
@@ -811,13 +811,13 @@
    "company": "Drata",
    "ats": "Ashby",
    "slug": "drata",
-   "open_roles": 3
+   "open_roles": 2
   },
   {
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 91
+   "open_roles": 86
   },
   {
    "company": "Figma",
@@ -835,7 +835,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 350
+   "open_roles": 349
   },
   {
    "company": "Hex",
@@ -883,7 +883,7 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 433
+   "open_roles": 435
   },
   {
    "company": "Motive",
@@ -901,7 +901,7 @@
    "company": "Nooks",
    "ats": "Ashby",
    "slug": "nooks",
-   "open_roles": 67
+   "open_roles": 66
   },
   {
    "company": "Notion",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 880
+   "open_roles": 881
   },
   {
    "company": "Palantir",
@@ -1009,13 +1009,13 @@
    "company": "Scale AI",
    "ats": "Greenhouse",
    "slug": "scaleai",
-   "open_roles": 161
+   "open_roles": 160
   },
   {
    "company": "Sierra",
    "ats": "Ashby",
    "slug": "sierra",
-   "open_roles": 199
+   "open_roles": 200
   },
   {
    "company": "Sigma Computing",
