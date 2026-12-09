@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:47+00:00",
+ "updated": "2026-12-09T13:31+00:00",
  "postings": [
   {
    "id": "gh-datadog-8372066",
@@ -745,7 +745,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 681
+   "open_roles": 682
   },
   {
    "company": "Attio",
@@ -817,7 +817,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 87
+   "open_roles": 86
   },
   {
    "company": "Figma",
@@ -829,7 +829,7 @@
    "company": "Glean",
    "ats": "Greenhouse",
    "slug": "gleanwork",
-   "open_roles": 112
+   "open_roles": 113
   },
   {
    "company": "Harvey",
@@ -865,7 +865,7 @@
    "company": "Lovable",
    "ats": "Ashby",
    "slug": "lovable",
-   "open_roles": 77
+   "open_roles": 80
   },
   {
    "company": "Mercury",
@@ -883,7 +883,7 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 432
+   "open_roles": 434
   },
   {
    "company": "Motive",
@@ -895,7 +895,7 @@
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 233
+   "open_roles": 229
   },
   {
    "company": "Nooks",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 882
+   "open_roles": 881
   },
   {
    "company": "Palantir",
@@ -997,7 +997,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 313
+   "open_roles": 312
   },
   {
    "company": "Sardine",
@@ -1033,7 +1033,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 738
+   "open_roles": 736
   },
   {
    "company": "Supabase",
