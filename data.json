@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:43+00:00",
+ "updated": "2026-12-10T16:39+00:00",
  "postings": [
   {
    "id": "gh-datadog-8372066",
@@ -215,7 +215,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 28,
+   "age_days": 29,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -335,7 +335,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 37,
+   "age_days": 38,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -375,7 +375,7 @@
    "office_quote": "",
    "pay": "$175K\u2013$241K",
    "posted": "2026-10-15",
-   "age_days": 55,
+   "age_days": 56,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -727,7 +727,7 @@
    "company": "Airtable",
    "ats": "Greenhouse",
    "slug": "airtable",
-   "open_roles": 12
+   "open_roles": 11
   },
   {
    "company": "Alloy",
@@ -745,7 +745,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 692
+   "open_roles": 700
   },
   {
    "company": "Attio",
@@ -763,7 +763,7 @@
    "company": "Brex",
    "ats": "Greenhouse",
    "slug": "brex",
-   "open_roles": 271
+   "open_roles": 268
   },
   {
    "company": "Campfire",
@@ -775,7 +775,7 @@
    "company": "Clay",
    "ats": "Ashby",
    "slug": "claylabs",
-   "open_roles": 61
+   "open_roles": 60
   },
   {
    "company": "Cockroach Labs",
@@ -787,7 +787,7 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 111
+   "open_roles": 110
   },
   {
    "company": "Databricks",
@@ -799,7 +799,7 @@
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 388
+   "open_roles": 387
   },
   {
    "company": "Decagon",
@@ -817,7 +817,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 87
+   "open_roles": 88
   },
   {
    "company": "Figma",
@@ -835,7 +835,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 349
+   "open_roles": 347
   },
   {
    "company": "Hex",
@@ -865,7 +865,7 @@
    "company": "Lovable",
    "ats": "Ashby",
    "slug": "lovable",
-   "open_roles": 80
+   "open_roles": 79
   },
   {
    "company": "Mercury",
@@ -889,19 +889,19 @@
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 177
+   "open_roles": 176
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 228
+   "open_roles": 226
   },
   {
    "company": "Nooks",
    "ats": "Ashby",
    "slug": "nooks",
-   "open_roles": 67
+   "open_roles": 66
   },
   {
    "company": "Notion",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 883
+   "open_roles": 892
   },
   {
    "company": "Palantir",
@@ -949,7 +949,7 @@
    "company": "Pigment",
    "ats": "Lever",
    "slug": "pigment",
-   "open_roles": 128
+   "open_roles": 126
   },
   {
    "company": "Pinecone",
@@ -967,7 +967,7 @@
    "company": "Ramp",
    "ats": "Ashby",
    "slug": "ramp",
-   "open_roles": 188
+   "open_roles": 189
   },
   {
    "company": "Replit",
@@ -991,19 +991,19 @@
    "company": "Rogo",
    "ats": "Ashby",
    "slug": "rogo",
-   "open_roles": 103
+   "open_roles": 102
   },
   {
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 311
+   "open_roles": 312
   },
   {
    "company": "Sardine",
    "ats": "Ashby",
    "slug": "sardine",
-   "open_roles": 33
+   "open_roles": 32
   },
   {
    "company": "Scale AI",
@@ -1015,13 +1015,13 @@
    "company": "Sierra",
    "ats": "Ashby",
    "slug": "sierra",
-   "open_roles": 197
+   "open_roles": 198
   },
   {
    "company": "Sigma Computing",
    "ats": "Greenhouse",
    "slug": "sigmacomputing",
-   "open_roles": 78
+   "open_roles": 77
   },
   {
    "company": "Spade",
@@ -1033,7 +1033,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 736
+   "open_roles": 732
   },
   {
    "company": "Supabase",
