@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:39+00:00",
+ "updated": "2026-12-10T19:20+00:00",
  "postings": [
   {
    "id": "gh-datadog-8372066",
@@ -15,7 +15,7 @@
    "office_quote": "",
    "pay": "$158K\u2013$210K",
    "posted": "2026-12-08",
-   "age_days": 1,
+   "age_days": 2,
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
@@ -76,26 +76,6 @@
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-11",
    "age_days": 28,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
-   "id": "gh-stripe-8354772",
-   "company": "Stripe",
-   "status": "",
-   "title": "Head of Enterprise Sales, East",
-   "url": "https://stripe.com/jobs/search?gh_jid=8354772",
-   "category": "Head of Sales",
-   "location": "New York ",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Not stated",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-11-09",
-   "age_days": 30,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -222,20 +202,20 @@
    "new": false
   },
   {
-   "id": "gh-brex-8928812002",
-   "company": "Brex",
+   "id": "gh-stripe-8354772",
+   "company": "Stripe",
    "status": "",
-   "title": "Senior Director, Client Sales",
-   "url": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
-   "category": "Director of Sales",
-   "location": "New York, New York, United States",
+   "title": "Head of Enterprise Sales, East",
+   "url": "https://stripe.com/jobs/search?gh_jid=8354772",
+   "category": "Head of Sales",
+   "location": "New York ",
    "tag": "NYC",
-   "office_days": 3,
-   "office": "3 days",
-   "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
-   "pay": "$316K\u2013$395K",
-   "posted": "2026-11-03",
-   "age_days": 36,
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-11-09",
+   "age_days": 31,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -258,6 +238,26 @@
    "age_days": 36,
    "stale": false,
    "source": "Ashby",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "gh-brex-8928812002",
+   "company": "Brex",
+   "status": "",
+   "title": "Senior Director, Client Sales",
+   "url": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
+   "category": "Director of Sales",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": 3,
+   "office": "3 days",
+   "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
+   "pay": "$316K\u2013$395K",
+   "posted": "2026-11-03",
+   "age_days": 37,
+   "stale": false,
+   "source": "Greenhouse",
    "score": 80,
    "new": false
   },
@@ -295,7 +295,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-10-08",
-   "age_days": 62,
+   "age_days": 63,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -315,7 +315,7 @@
    "office_quote": "",
    "pay": "$170K\u2013$215K",
    "posted": "2026-10-08",
-   "age_days": 62,
+   "age_days": 63,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -395,7 +395,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-09-15",
-   "age_days": 85,
+   "age_days": 86,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -415,7 +415,7 @@
    "office_quote": "",
    "pay": "$318K\u2013$425K",
    "posted": "2026-09-08",
-   "age_days": 92,
+   "age_days": 93,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -495,7 +495,7 @@
    "office_quote": "Decagon is a fully in person company based in our New York office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-20",
-   "age_days": 111,
+   "age_days": 112,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -745,7 +745,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 700
+   "open_roles": 703
   },
   {
    "company": "Attio",
@@ -757,13 +757,13 @@
    "company": "Baseten",
    "ats": "Ashby",
    "slug": "baseten",
-   "open_roles": 114
+   "open_roles": 111
   },
   {
    "company": "Brex",
    "ats": "Greenhouse",
    "slug": "brex",
-   "open_roles": 268
+   "open_roles": 271
   },
   {
    "company": "Campfire",
@@ -799,7 +799,7 @@
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 387
+   "open_roles": 385
   },
   {
    "company": "Decagon",
@@ -811,7 +811,7 @@
    "company": "Drata",
    "ats": "Ashby",
    "slug": "drata",
-   "open_roles": 2
+   "open_roles": 3
   },
   {
    "company": "ElevenLabs",
@@ -853,7 +853,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 329
+   "open_roles": 328
   },
   {
    "company": "Linear",
@@ -883,19 +883,19 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 441
+   "open_roles": 439
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 176
+   "open_roles": 177
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 226
+   "open_roles": 228
   },
   {
    "company": "Nooks",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 892
+   "open_roles": 896
   },
   {
    "company": "Palantir",
@@ -937,7 +937,7 @@
    "company": "Perplexity",
    "ats": "Ashby",
    "slug": "perplexity",
-   "open_roles": 146
+   "open_roles": 145
   },
   {
    "company": "Persona",
@@ -961,7 +961,7 @@
    "company": "Plaid",
    "ats": "Ashby",
    "slug": "plaid",
-   "open_roles": 140
+   "open_roles": 142
   },
   {
    "company": "Ramp",
@@ -991,13 +991,13 @@
    "company": "Rogo",
    "ats": "Ashby",
    "slug": "rogo",
-   "open_roles": 102
+   "open_roles": 103
   },
   {
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 312
+   "open_roles": 311
   },
   {
    "company": "Sardine",
@@ -1033,7 +1033,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 732
+   "open_roles": 727
   },
   {
    "company": "Supabase",
@@ -1069,7 +1069,7 @@
    "company": "Vanta",
    "ats": "Ashby",
    "slug": "vanta",
-   "open_roles": 49
+   "open_roles": 50
   },
   {
    "company": "Vercel",
@@ -1081,7 +1081,7 @@
    "company": "Writer",
    "ats": "Ashby",
    "slug": "writer",
-   "open_roles": 48
+   "open_roles": 49
   }
  ],
  "missing": [
