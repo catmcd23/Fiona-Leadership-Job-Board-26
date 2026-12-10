@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:47+00:00",
+ "updated": "2026-12-10T07:55+00:00",
  "postings": [
   {
    "id": "gh-datadog-8372066",
@@ -35,7 +35,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-12-01",
-   "age_days": 8,
+   "age_days": 9,
    "stale": false,
    "source": "Ashby",
    "score": 90,
@@ -75,7 +75,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office - Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-11",
-   "age_days": 27,
+   "age_days": 28,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -745,7 +745,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 684
+   "open_roles": 690
   },
   {
    "company": "Attio",
@@ -793,7 +793,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 818
+   "open_roles": 817
   },
   {
    "company": "Datadog",
@@ -829,13 +829,13 @@
    "company": "Glean",
    "ats": "Greenhouse",
    "slug": "gleanwork",
-   "open_roles": 112
+   "open_roles": 109
   },
   {
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 350
+   "open_roles": 349
   },
   {
    "company": "Hex",
@@ -883,7 +883,7 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 442
+   "open_roles": 443
   },
   {
    "company": "Motive",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 878
+   "open_roles": 881
   },
   {
    "company": "Palantir",
@@ -1033,7 +1033,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 737
+   "open_roles": 739
   },
   {
    "company": "Supabase",
