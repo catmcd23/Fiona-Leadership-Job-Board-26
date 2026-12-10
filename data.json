@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:55+00:00",
+ "updated": "2026-12-10T10:46+00:00",
  "postings": [
   {
    "id": "gh-datadog-8372066",
@@ -475,7 +475,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 107,
+   "age_days": 108,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -793,13 +793,13 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 817
+   "open_roles": 821
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 390
+   "open_roles": 388
   },
   {
    "company": "Decagon",
@@ -853,7 +853,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 331
+   "open_roles": 330
   },
   {
    "company": "Linear",
@@ -883,13 +883,13 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 443
+   "open_roles": 442
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 176
+   "open_roles": 177
   },
   {
    "company": "Navan",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 881
+   "open_roles": 883
   },
   {
    "company": "Palantir",
@@ -949,7 +949,7 @@
    "company": "Pigment",
    "ats": "Lever",
    "slug": "pigment",
-   "open_roles": 130
+   "open_roles": 128
   },
   {
    "company": "Pinecone",
@@ -1033,13 +1033,13 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 739
+   "open_roles": 738
   },
   {
    "company": "Supabase",
    "ats": "Ashby",
    "slug": "supabase",
-   "open_roles": 80
+   "open_roles": 81
   },
   {
    "company": "Tabs",
