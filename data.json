@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:33+00:00",
+ "updated": "2026-12-10T04:47+00:00",
  "postings": [
   {
    "id": "gh-datadog-8372066",
@@ -275,7 +275,7 @@
    "office_quote": "",
    "pay": "$310K\u2013$360K",
    "posted": "2026-10-23",
-   "age_days": 47,
+   "age_days": 48,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -455,7 +455,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-09-01",
-   "age_days": 99,
+   "age_days": 100,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -515,7 +515,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 126,
+   "age_days": 127,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -535,7 +535,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 126,
+   "age_days": 127,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -555,7 +555,7 @@
    "office_quote": "",
    "pay": "$360K \u2013 $380K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 126,
+   "age_days": 127,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -575,7 +575,7 @@
    "office_quote": "",
    "pay": "$300K \u2013 $345K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 126,
+   "age_days": 127,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -595,7 +595,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 126,
+   "age_days": 127,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -615,7 +615,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 126,
+   "age_days": 127,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -635,7 +635,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K",
    "posted": "2026-07-22",
-   "age_days": 140,
+   "age_days": 141,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -745,7 +745,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 683
+   "open_roles": 684
   },
   {
    "company": "Attio",
@@ -757,7 +757,7 @@
    "company": "Baseten",
    "ats": "Ashby",
    "slug": "baseten",
-   "open_roles": 115
+   "open_roles": 114
   },
   {
    "company": "Brex",
@@ -775,7 +775,7 @@
    "company": "Clay",
    "ats": "Ashby",
    "slug": "claylabs",
-   "open_roles": 60
+   "open_roles": 61
   },
   {
    "company": "Cockroach Labs",
@@ -793,7 +793,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 822
+   "open_roles": 818
   },
   {
    "company": "Datadog",
@@ -835,7 +835,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 351
+   "open_roles": 350
   },
   {
    "company": "Hex",
@@ -883,7 +883,7 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 441
+   "open_roles": 442
   },
   {
    "company": "Motive",
@@ -907,7 +907,7 @@
    "company": "Notion",
    "ats": "Ashby",
    "slug": "notion",
-   "open_roles": 171
+   "open_roles": 170
   },
   {
    "company": "Numeric",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 877
+   "open_roles": 878
   },
   {
    "company": "Palantir",
@@ -961,7 +961,7 @@
    "company": "Plaid",
    "ats": "Ashby",
    "slug": "plaid",
-   "open_roles": 138
+   "open_roles": 139
   },
   {
    "company": "Ramp",
@@ -997,7 +997,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 312
+   "open_roles": 313
   },
   {
    "company": "Sardine",
@@ -1033,7 +1033,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 739
+   "open_roles": 737
   },
   {
    "company": "Supabase",
