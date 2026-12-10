@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:46+00:00",
+ "updated": "2026-12-10T13:43+00:00",
  "postings": [
   {
    "id": "gh-datadog-8372066",
@@ -739,13 +739,13 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 165
+   "open_roles": 166
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 690
+   "open_roles": 692
   },
   {
    "company": "Attio",
@@ -787,7 +787,7 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 110
+   "open_roles": 111
   },
   {
    "company": "Databricks",
@@ -823,7 +823,7 @@
    "company": "Figma",
    "ats": "Greenhouse",
    "slug": "figma",
-   "open_roles": 147
+   "open_roles": 148
   },
   {
    "company": "Glean",
@@ -853,7 +853,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 330
+   "open_roles": 329
   },
   {
    "company": "Linear",
@@ -883,7 +883,7 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 442
+   "open_roles": 441
   },
   {
    "company": "Motive",
@@ -961,7 +961,7 @@
    "company": "Plaid",
    "ats": "Ashby",
    "slug": "plaid",
-   "open_roles": 139
+   "open_roles": 140
   },
   {
    "company": "Ramp",
@@ -979,7 +979,7 @@
    "company": "Rho",
    "ats": "Ashby",
    "slug": "rho",
-   "open_roles": 46
+   "open_roles": 47
   },
   {
    "company": "Rillet",
@@ -997,7 +997,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 313
+   "open_roles": 311
   },
   {
    "company": "Sardine",
@@ -1015,7 +1015,7 @@
    "company": "Sierra",
    "ats": "Ashby",
    "slug": "sierra",
-   "open_roles": 198
+   "open_roles": 197
   },
   {
    "company": "Sigma Computing",
@@ -1033,13 +1033,13 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 738
+   "open_roles": 736
   },
   {
    "company": "Supabase",
    "ats": "Ashby",
    "slug": "supabase",
-   "open_roles": 81
+   "open_roles": 80
   },
   {
    "company": "Tabs",
