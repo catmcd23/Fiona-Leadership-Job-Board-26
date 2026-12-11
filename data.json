@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:32+00:00",
+ "updated": "2026-12-11T19:17+00:00",
  "postings": [
   {
    "id": "gh-gomotive-8981985002",
@@ -255,27 +255,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-09",
-   "age_days": 31,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
-   "id": "gh-brex-8928812002",
-   "company": "Brex",
-   "status": "",
-   "title": "Senior Director, Client Sales",
-   "url": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
-   "category": "Director of Sales",
-   "location": "New York, New York, United States",
-   "tag": "NYC",
-   "office_days": 3,
-   "office": "3 days",
-   "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
-   "pay": "$316K\u2013$395K",
-   "posted": "2026-11-03",
-   "age_days": 37,
+   "age_days": 32,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -298,6 +278,26 @@
    "age_days": 37,
    "stale": false,
    "source": "Ashby",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "gh-brex-8928812002",
+   "company": "Brex",
+   "status": "",
+   "title": "Senior Director, Client Sales",
+   "url": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
+   "category": "Director of Sales",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": 3,
+   "office": "3 days",
+   "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
+   "pay": "$316K\u2013$395K",
+   "posted": "2026-11-03",
+   "age_days": 38,
+   "stale": false,
+   "source": "Greenhouse",
    "score": 80,
    "new": false
   },
@@ -335,7 +335,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-10-08",
-   "age_days": 63,
+   "age_days": 64,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -415,7 +415,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-09-15",
-   "age_days": 86,
+   "age_days": 87,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -435,7 +435,7 @@
    "office_quote": "",
    "pay": "$318K\u2013$425K",
    "posted": "2026-09-08",
-   "age_days": 93,
+   "age_days": 94,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -515,7 +515,7 @@
    "office_quote": "Decagon is a fully in person company based in our New York office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-20",
-   "age_days": 112,
+   "age_days": 113,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -753,19 +753,19 @@
    "company": "Alloy",
    "ats": "Greenhouse",
    "slug": "alloy",
-   "open_roles": 30
+   "open_roles": 31
   },
   {
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 165
+   "open_roles": 167
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 708
+   "open_roles": 709
   },
   {
    "company": "Attio",
@@ -777,13 +777,13 @@
    "company": "Baseten",
    "ats": "Ashby",
    "slug": "baseten",
-   "open_roles": 111
+   "open_roles": 112
   },
   {
    "company": "Brex",
    "ats": "Greenhouse",
    "slug": "brex",
-   "open_roles": 278
+   "open_roles": 285
   },
   {
    "company": "Campfire",
@@ -795,7 +795,7 @@
    "company": "Clay",
    "ats": "Ashby",
    "slug": "claylabs",
-   "open_roles": 58
+   "open_roles": 57
   },
   {
    "company": "Cockroach Labs",
@@ -807,19 +807,19 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 113
+   "open_roles": 114
   },
   {
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 810
+   "open_roles": 809
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 400
+   "open_roles": 402
   },
   {
    "company": "Decagon",
@@ -843,7 +843,7 @@
    "company": "Figma",
    "ats": "Greenhouse",
    "slug": "figma",
-   "open_roles": 150
+   "open_roles": 149
   },
   {
    "company": "Glean",
@@ -855,7 +855,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 341
+   "open_roles": 340
   },
   {
    "company": "Hex",
@@ -873,7 +873,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 332
+   "open_roles": 333
   },
   {
    "company": "Linear",
@@ -903,13 +903,13 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 449
+   "open_roles": 448
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 179
+   "open_roles": 181
   },
   {
    "company": "Navan",
@@ -981,7 +981,7 @@
    "company": "Plaid",
    "ats": "Ashby",
    "slug": "plaid",
-   "open_roles": 142
+   "open_roles": 141
   },
   {
    "company": "Ramp",
@@ -999,7 +999,7 @@
    "company": "Rho",
    "ats": "Ashby",
    "slug": "rho",
-   "open_roles": 47
+   "open_roles": 48
   },
   {
    "company": "Rillet",
@@ -1017,13 +1017,13 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 311
+   "open_roles": 314
   },
   {
    "company": "Sardine",
    "ats": "Ashby",
    "slug": "sardine",
-   "open_roles": 32
+   "open_roles": 33
   },
   {
    "company": "Scale AI",
@@ -1053,7 +1053,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 727
+   "open_roles": 728
   },
   {
    "company": "Supabase",
@@ -1071,7 +1071,7 @@
    "company": "Temporal",
    "ats": "Ashby",
    "slug": "temporal",
-   "open_roles": 101
+   "open_roles": 103
   },
   {
    "company": "Thera",
@@ -1089,7 +1089,7 @@
    "company": "Vanta",
    "ats": "Ashby",
    "slug": "vanta",
-   "open_roles": 50
+   "open_roles": 49
   },
   {
    "company": "Vercel",
