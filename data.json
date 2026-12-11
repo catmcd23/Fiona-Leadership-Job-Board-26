@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:31+00:00",
+ "updated": "2026-12-11T16:32+00:00",
  "postings": [
   {
    "id": "gh-gomotive-8981985002",
@@ -235,7 +235,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 29,
+   "age_days": 30,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -342,26 +342,6 @@
    "new": false
   },
   {
-   "id": "gh-alphasense-8875557002",
-   "company": "AlphaSense",
-   "status": "",
-   "title": "Director, Corporate Strategic Sales",
-   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8875557002",
-   "category": "Director of Sales",
-   "location": "New York, New York, United States",
-   "tag": "NYC",
-   "office_days": null,
-   "office": "Hybrid (days not stated)",
-   "office_quote": "",
-   "pay": "$170K\u2013$215K",
-   "posted": "2026-10-08",
-   "age_days": 63,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "gh-datadog-8314112",
    "company": "Datadog",
    "status": "",
@@ -375,7 +355,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 38,
+   "age_days": 39,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -415,7 +395,7 @@
    "office_quote": "",
    "pay": "$175K\u2013$241K",
    "posted": "2026-10-15",
-   "age_days": 56,
+   "age_days": 57,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -779,19 +759,19 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 166
+   "open_roles": 165
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 705
+   "open_roles": 708
   },
   {
    "company": "Attio",
    "ats": "Ashby",
    "slug": "attio",
-   "open_roles": 23
+   "open_roles": 24
   },
   {
    "company": "Baseten",
@@ -815,7 +795,7 @@
    "company": "Clay",
    "ats": "Ashby",
    "slug": "claylabs",
-   "open_roles": 60
+   "open_roles": 58
   },
   {
    "company": "Cockroach Labs",
@@ -827,25 +807,25 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 109
+   "open_roles": 113
   },
   {
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 809
+   "open_roles": 810
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 396
+   "open_roles": 400
   },
   {
    "company": "Decagon",
    "ats": "Ashby",
    "slug": "decagon",
-   "open_roles": 89
+   "open_roles": 88
   },
   {
    "company": "Drata",
@@ -875,7 +855,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 343
+   "open_roles": 341
   },
   {
    "company": "Hex",
@@ -893,7 +873,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 328
+   "open_roles": 332
   },
   {
    "company": "Linear",
@@ -905,13 +885,13 @@
    "company": "Lovable",
    "ats": "Ashby",
    "slug": "lovable",
-   "open_roles": 80
+   "open_roles": 79
   },
   {
    "company": "Mercury",
    "ats": "Greenhouse",
    "slug": "mercury",
-   "open_roles": 64
+   "open_roles": 66
   },
   {
    "company": "Modern Treasury",
@@ -923,13 +903,13 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 446
+   "open_roles": 449
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 178
+   "open_roles": 179
   },
   {
    "company": "Navan",
@@ -959,7 +939,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 905
+   "open_roles": 904
   },
   {
    "company": "Palantir",
@@ -1007,7 +987,7 @@
    "company": "Ramp",
    "ats": "Ashby",
    "slug": "ramp",
-   "open_roles": 185
+   "open_roles": 184
   },
   {
    "company": "Replit",
@@ -1037,7 +1017,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 309
+   "open_roles": 311
   },
   {
    "company": "Sardine",
@@ -1049,7 +1029,7 @@
    "company": "Scale AI",
    "ats": "Greenhouse",
    "slug": "scaleai",
-   "open_roles": 161
+   "open_roles": 162
   },
   {
    "company": "Sierra",
@@ -1067,13 +1047,13 @@
    "company": "Spade",
    "ats": "Ashby",
    "slug": "spade",
-   "open_roles": 10
+   "open_roles": 11
   },
   {
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 728
+   "open_roles": 727
   },
   {
    "company": "Supabase",
@@ -1091,7 +1071,7 @@
    "company": "Temporal",
    "ats": "Ashby",
    "slug": "temporal",
-   "open_roles": 98
+   "open_roles": 101
   },
   {
    "company": "Thera",
