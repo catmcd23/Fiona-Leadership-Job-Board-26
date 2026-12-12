@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:01+00:00",
+ "updated": "2026-12-12T19:05+00:00",
  "postings": [
   {
    "id": "gh-gomotive-8981985002",
@@ -235,27 +235,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-09",
-   "age_days": 32,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
-   "id": "gh-brex-8928812002",
-   "company": "Brex",
-   "status": "",
-   "title": "Senior Director, Client Sales",
-   "url": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
-   "category": "Director of Sales",
-   "location": "New York, New York, United States",
-   "tag": "NYC",
-   "office_days": 3,
-   "office": "3 days",
-   "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
-   "pay": "$316K\u2013$395K",
-   "posted": "2026-11-03",
-   "age_days": 38,
+   "age_days": 33,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -278,6 +258,26 @@
    "age_days": 38,
    "stale": false,
    "source": "Ashby",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "gh-brex-8928812002",
+   "company": "Brex",
+   "status": "",
+   "title": "Senior Director, Client Sales",
+   "url": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
+   "category": "Director of Sales",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": 3,
+   "office": "3 days",
+   "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
+   "pay": "$316K\u2013$395K",
+   "posted": "2026-11-03",
+   "age_days": 39,
+   "stale": false,
+   "source": "Greenhouse",
    "score": 80,
    "new": false
   },
@@ -315,7 +315,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-10-08",
-   "age_days": 64,
+   "age_days": 65,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -415,7 +415,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-09-15",
-   "age_days": 87,
+   "age_days": 88,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -435,7 +435,7 @@
    "office_quote": "",
    "pay": "$318K\u2013$425K",
    "posted": "2026-09-08",
-   "age_days": 94,
+   "age_days": 95,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -515,7 +515,7 @@
    "office_quote": "Decagon is a fully in person company based in our New York office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-20",
-   "age_days": 113,
+   "age_days": 114,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -807,7 +807,7 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 116
+   "open_roles": 117
   },
   {
    "company": "Databricks",
@@ -1017,7 +1017,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 314
+   "open_roles": 316
   },
   {
    "company": "Sardine",
@@ -1053,7 +1053,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 734
+   "open_roles": 733
   },
   {
    "company": "Supabase",
