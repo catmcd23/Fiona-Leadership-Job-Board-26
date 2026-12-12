@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:19+00:00",
+ "updated": "2026-12-12T13:12+00:00",
  "postings": [
   {
    "id": "gh-gomotive-8981985002",
@@ -495,7 +495,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 109,
+   "age_days": 110,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -807,7 +807,7 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 114
+   "open_roles": 115
   },
   {
    "company": "Databricks",
