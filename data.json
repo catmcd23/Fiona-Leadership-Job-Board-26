@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:34+00:00",
+ "updated": "2026-12-12T07:28+00:00",
  "postings": [
   {
    "id": "gh-datadog-8429681",
@@ -75,7 +75,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-12-01",
-   "age_days": 10,
+   "age_days": 11,
    "stale": false,
    "source": "Ashby",
    "score": 90,
@@ -115,7 +115,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office - Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-11",
-   "age_days": 29,
+   "age_days": 30,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -1053,7 +1053,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 733
+   "open_roles": 734
   },
   {
    "company": "Supabase",
