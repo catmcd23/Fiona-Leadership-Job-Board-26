@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:12+00:00",
+ "updated": "2026-12-12T16:01+00:00",
  "postings": [
   {
    "id": "gh-gomotive-8981985002",
@@ -222,26 +222,6 @@
    "new": false
   },
   {
-   "id": "gh-datadog-8368886",
-   "company": "Datadog",
-   "status": "",
-   "title": "Director, Enterprise Sales",
-   "url": "https://careers.datadoghq.com/detail/8368886/?gh_jid=8368886",
-   "category": "Director of Sales",
-   "location": "Colombia, Remote",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-11-11",
-   "age_days": 30,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 80,
-   "new": false
-  },
-  {
    "id": "gh-stripe-8354772",
    "company": "Stripe",
    "status": "",
@@ -342,6 +322,26 @@
    "new": false
   },
   {
+   "id": "gh-datadog-8368886",
+   "company": "Datadog",
+   "status": "",
+   "title": "Director, Enterprise Sales",
+   "url": "https://careers.datadoghq.com/detail/8368886/?gh_jid=8368886",
+   "category": "Director of Sales",
+   "location": "Colombia, Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-11-11",
+   "age_days": 31,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 70,
+   "new": false
+  },
+  {
    "id": "gh-datadog-8314112",
    "company": "Datadog",
    "status": "",
@@ -355,7 +355,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 39,
+   "age_days": 40,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -395,7 +395,7 @@
    "office_quote": "",
    "pay": "$175K\u2013$241K",
    "posted": "2026-10-15",
-   "age_days": 57,
+   "age_days": 58,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -807,7 +807,7 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 115
+   "open_roles": 116
   },
   {
    "company": "Databricks",
@@ -873,7 +873,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 333
+   "open_roles": 332
   },
   {
    "company": "Linear",
