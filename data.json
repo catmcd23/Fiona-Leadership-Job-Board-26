@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:28+00:00",
+ "updated": "2026-12-12T04:34+00:00",
  "postings": [
   {
    "id": "gh-datadog-8429681",
@@ -315,7 +315,7 @@
    "office_quote": "",
    "pay": "$310K\u2013$360K",
    "posted": "2026-10-23",
-   "age_days": 49,
+   "age_days": 50,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -475,7 +475,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-09-01",
-   "age_days": 101,
+   "age_days": 102,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -535,7 +535,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 128,
+   "age_days": 129,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -555,7 +555,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 128,
+   "age_days": 129,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -575,7 +575,7 @@
    "office_quote": "",
    "pay": "$360K \u2013 $380K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 128,
+   "age_days": 129,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -595,7 +595,7 @@
    "office_quote": "",
    "pay": "$300K \u2013 $345K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 128,
+   "age_days": 129,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -615,7 +615,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 128,
+   "age_days": 129,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -635,7 +635,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 128,
+   "age_days": 129,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -655,7 +655,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K",
    "posted": "2026-07-22",
-   "age_days": 142,
+   "age_days": 143,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -759,13 +759,13 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 167
+   "open_roles": 166
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 716
+   "open_roles": 718
   },
   {
    "company": "Attio",
@@ -1017,7 +1017,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 316
+   "open_roles": 314
   },
   {
    "company": "Sardine",
@@ -1035,7 +1035,7 @@
    "company": "Sierra",
    "ats": "Ashby",
    "slug": "sierra",
-   "open_roles": 200
+   "open_roles": 201
   },
   {
    "company": "Sigma Computing",
