@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:55+00:00",
+ "updated": "2026-12-13T10:26+00:00",
  "postings": [
   {
    "id": "gh-brex-8984570002",
@@ -19,26 +19,6 @@
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
-   "new": true
-  },
-  {
-   "id": "gh-datadog-8429681",
-   "company": "Datadog",
-   "status": "",
-   "title": "Director, Enterprise Sales (Italy)",
-   "url": "https://careers.datadoghq.com/detail/8429681/?gh_jid=8429681",
-   "category": "Director of Sales",
-   "location": "Italy, Remote",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-12-11",
-   "age_days": 1,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
    "new": false
   },
   {
@@ -75,6 +55,26 @@
    "office_quote": "",
    "pay": "$158K\u2013$210K",
    "posted": "2026-12-10",
+   "age_days": 2,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "gh-datadog-8429681",
+   "company": "Datadog",
+   "status": "",
+   "title": "Director, Enterprise Sales (Italy)",
+   "url": "https://careers.datadoghq.com/detail/8429681/?gh_jid=8429681",
+   "category": "Director of Sales",
+   "location": "Italy, Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-12-11",
    "age_days": 2,
    "stale": false,
    "source": "Greenhouse",
@@ -935,7 +935,7 @@
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 222
+   "open_roles": 221
   },
   {
    "company": "Nooks",
