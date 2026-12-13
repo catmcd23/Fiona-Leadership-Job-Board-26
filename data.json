@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-13T04:49+00:00",
+ "updated": "2026-12-13T07:55+00:00",
  "postings": [
+  {
+   "id": "gh-brex-8984570002",
+   "company": "Brex",
+   "status": "",
+   "title": "Head of Small Business & Startup Sales",
+   "url": "https://www.brex.com/careers/8984570002?gh_jid=8984570002",
+   "category": "Head of Sales",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": 3,
+   "office": "3 days",
+   "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
+   "pay": "$343K\u2013$429K",
+   "posted": "2026-12-13",
+   "age_days": 0,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 100,
+   "new": true
+  },
   {
    "id": "gh-datadog-8429681",
    "company": "Datadog",
@@ -75,7 +95,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-12-01",
-   "age_days": 11,
+   "age_days": 12,
    "stale": false,
    "source": "Ashby",
    "score": 90,
@@ -96,26 +116,6 @@
    "pay": "$275K\u2013$350K",
    "posted": "2026-11-25",
    "age_days": 17,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
-   "id": "gh-brex-8938894002",
-   "company": "Brex",
-   "status": "",
-   "title": "Director, Enterprise Sales",
-   "url": "https://www.brex.com/careers/8938894002?gh_jid=8938894002",
-   "category": "Director of Sales",
-   "location": "New York, New York, United States",
-   "tag": "NYC",
-   "office_days": 3,
-   "office": "3 days",
-   "office_quote": "We currently require a minimum of three days per week in the office - Monday, Wednesday, and Thursday.",
-   "pay": "$316K\u2013$395K",
-   "posted": "2026-11-11",
-   "age_days": 30,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -216,6 +216,26 @@
    "pay": "$440K\u2013$550K",
    "posted": "2026-11-13",
    "age_days": 29,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
+   "new": false
+  },
+  {
+   "id": "gh-brex-8938894002",
+   "company": "Brex",
+   "status": "",
+   "title": "Director, Enterprise Sales",
+   "url": "https://www.brex.com/careers/8938894002?gh_jid=8938894002",
+   "category": "Director of Sales",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": 3,
+   "office": "3 days",
+   "office_quote": "We currently require a minimum of three days per week in the office - Monday, Wednesday, and Thursday.",
+   "pay": "$316K\u2013$395K",
+   "posted": "2026-11-11",
+   "age_days": 31,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -783,7 +803,7 @@
    "company": "Brex",
    "ats": "Greenhouse",
    "slug": "brex",
-   "open_roles": 285
+   "open_roles": 288
   },
   {
    "company": "Campfire",
@@ -837,7 +857,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 84
+   "open_roles": 83
   },
   {
    "company": "Figma",
