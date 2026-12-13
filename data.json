@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:14+00:00",
+ "updated": "2026-12-13T16:02+00:00",
  "postings": [
   {
    "id": "gh-brex-8984570002",
@@ -355,7 +355,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 31,
+   "age_days": 32,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -375,7 +375,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 40,
+   "age_days": 41,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -415,7 +415,7 @@
    "office_quote": "",
    "pay": "$175K\u2013$241K",
    "posted": "2026-10-15",
-   "age_days": 58,
+   "age_days": 59,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -875,7 +875,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 337
+   "open_roles": 335
   },
   {
    "company": "Hex",
@@ -1073,7 +1073,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 732
+   "open_roles": 731
   },
   {
    "company": "Supabase",
