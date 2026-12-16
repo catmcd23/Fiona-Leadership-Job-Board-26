@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:57+00:00",
+ "updated": "2026-12-16T05:50+00:00",
  "postings": [
   {
    "id": "gh-brex-8984570002",
@@ -35,7 +35,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-12-10",
-   "age_days": 4,
+   "age_days": 5,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -55,7 +55,7 @@
    "office_quote": "",
    "pay": "$158K\u2013$210K",
    "posted": "2026-12-10",
-   "age_days": 4,
+   "age_days": 5,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -75,7 +75,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-12-01",
-   "age_days": 14,
+   "age_days": 15,
    "stale": false,
    "source": "Ashby",
    "score": 90,
@@ -95,7 +95,7 @@
    "office_quote": "",
    "pay": "$275K\u2013$350K",
    "posted": "2026-11-25",
-   "age_days": 19,
+   "age_days": 20,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -115,7 +115,7 @@
    "office_quote": "",
    "pay": "$276.5K \u2013 $367.5K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-11-25",
-   "age_days": 20,
+   "age_days": 21,
    "stale": false,
    "source": "Ashby",
    "score": 80,
@@ -135,7 +135,7 @@
    "office_quote": "Decagon is a fully in person company based in our Boston office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-11-23",
-   "age_days": 21,
+   "age_days": 22,
    "stale": false,
    "source": "Ashby",
    "score": 80,
@@ -155,7 +155,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office - Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-11",
-   "age_days": 33,
+   "age_days": 34,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -175,7 +175,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-09",
-   "age_days": 35,
+   "age_days": 36,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -195,7 +195,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-03",
-   "age_days": 41,
+   "age_days": 42,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -215,7 +215,7 @@
    "office_quote": "",
    "pay": "$198K \u2013 $258.8K \u2022 Offers Equity \u2022 Multiple Ranges",
    "posted": "2026-11-03",
-   "age_days": 41,
+   "age_days": 42,
    "stale": false,
    "source": "Ashby",
    "score": 80,
@@ -235,7 +235,7 @@
    "office_quote": "",
    "pay": "$310K\u2013$360K",
    "posted": "2026-10-23",
-   "age_days": 53,
+   "age_days": 54,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -255,7 +255,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-10-08",
-   "age_days": 67,
+   "age_days": 68,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -275,7 +275,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-13",
-   "age_days": 31,
+   "age_days": 32,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -295,7 +295,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-13",
-   "age_days": 31,
+   "age_days": 32,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -315,7 +315,7 @@
    "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
    "pay": "$440K\u2013$550K",
    "posted": "2026-11-13",
-   "age_days": 31,
+   "age_days": 32,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -335,7 +335,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 33,
+   "age_days": 34,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -355,7 +355,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 42,
+   "age_days": 43,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -375,7 +375,7 @@
    "office_quote": "",
    "pay": "$170K\u2013$215K",
    "posted": "2026-10-15",
-   "age_days": 60,
+   "age_days": 61,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -395,27 +395,7 @@
    "office_quote": "",
    "pay": "$175K\u2013$241K",
    "posted": "2026-10-15",
-   "age_days": 60,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "gh-gomotive-8811243002",
-   "company": "Motive",
-   "status": "",
-   "title": "Regional Vice President, Strategic West Sales",
-   "url": "https://job-boards.greenhouse.io/gomotive/jobs/8811243002",
-   "category": "VP of Sales",
-   "location": "United States - Remote",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-09-15",
-   "age_days": 90,
+   "age_days": 61,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -435,7 +415,7 @@
    "office_quote": "",
    "pay": "$318K\u2013$425K",
    "posted": "2026-09-08",
-   "age_days": 97,
+   "age_days": 98,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -455,7 +435,7 @@
    "office_quote": "",
    "pay": "$236K\u2013$315K",
    "posted": "2026-09-02",
-   "age_days": 103,
+   "age_days": 104,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -475,7 +455,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-09-01",
-   "age_days": 105,
+   "age_days": 106,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -495,7 +475,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 112,
+   "age_days": 113,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -515,7 +495,7 @@
    "office_quote": "Decagon is a fully in person company based in our New York office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-20",
-   "age_days": 116,
+   "age_days": 117,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -535,7 +515,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 132,
+   "age_days": 133,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -555,7 +535,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 132,
+   "age_days": 133,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -575,7 +555,7 @@
    "office_quote": "",
    "pay": "$360K \u2013 $380K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 132,
+   "age_days": 133,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -595,7 +575,7 @@
    "office_quote": "",
    "pay": "$300K \u2013 $345K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 132,
+   "age_days": 133,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -615,7 +595,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 132,
+   "age_days": 133,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -635,7 +615,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 132,
+   "age_days": 133,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -655,7 +635,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K",
    "posted": "2026-07-22",
-   "age_days": 146,
+   "age_days": 147,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -675,7 +655,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-07-10",
-   "age_days": 157,
+   "age_days": 158,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -695,7 +675,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-07-10",
-   "age_days": 157,
+   "age_days": 158,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -715,10 +695,30 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-01-16",
-   "age_days": 332,
+   "age_days": 333,
    "stale": true,
    "source": "Ashby",
    "score": 50,
+   "new": false
+  },
+  {
+   "id": "gh-gomotive-8811243002",
+   "company": "Motive",
+   "status": "",
+   "title": "Regional Vice President, Strategic West Sales",
+   "url": "https://job-boards.greenhouse.io/gomotive/jobs/8811243002",
+   "category": "VP of Sales",
+   "location": "United States - Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-09-15",
+   "age_days": 91,
+   "stale": true,
+   "source": "Greenhouse",
+   "score": 40,
    "new": false
   },
   {
@@ -735,7 +735,7 @@
    "office_quote": "",
    "pay": "$390K\u2013$400K",
    "posted": "2026-01-23",
-   "age_days": 325,
+   "age_days": 326,
    "stale": true,
    "source": "Lever",
    "score": 40,
@@ -753,19 +753,19 @@
    "company": "Alloy",
    "ats": "Greenhouse",
    "slug": "alloy",
-   "open_roles": 30
+   "open_roles": 31
   },
   {
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 163
+   "open_roles": 164
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 718
+   "open_roles": 720
   },
   {
    "company": "Attio",
@@ -777,13 +777,13 @@
    "company": "Baseten",
    "ats": "Ashby",
    "slug": "baseten",
-   "open_roles": 111
+   "open_roles": 110
   },
   {
    "company": "Brex",
    "ats": "Greenhouse",
    "slug": "brex",
-   "open_roles": 280
+   "open_roles": 273
   },
   {
    "company": "Campfire",
@@ -795,7 +795,7 @@
    "company": "Clay",
    "ats": "Ashby",
    "slug": "claylabs",
-   "open_roles": 57
+   "open_roles": 55
   },
   {
    "company": "Cockroach Labs",
@@ -807,19 +807,19 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 118
+   "open_roles": 125
   },
   {
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 791
+   "open_roles": 782
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 399
+   "open_roles": 403
   },
   {
    "company": "Decagon",
@@ -837,31 +837,31 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 90
+   "open_roles": 92
   },
   {
    "company": "Figma",
    "ats": "Greenhouse",
    "slug": "figma",
-   "open_roles": 151
+   "open_roles": 153
   },
   {
    "company": "Glean",
    "ats": "Greenhouse",
    "slug": "gleanwork",
-   "open_roles": 108
+   "open_roles": 109
   },
   {
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 339
+   "open_roles": 341
   },
   {
    "company": "Hex",
    "ats": "Ashby",
    "slug": "hex",
-   "open_roles": 43
+   "open_roles": 41
   },
   {
    "company": "Kombo",
@@ -873,13 +873,13 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 331
+   "open_roles": 334
   },
   {
    "company": "Linear",
    "ats": "Ashby",
    "slug": "linear",
-   "open_roles": 31
+   "open_roles": 32
   },
   {
    "company": "Lovable",
@@ -891,7 +891,7 @@
    "company": "Mercury",
    "ats": "Greenhouse",
    "slug": "mercury",
-   "open_roles": 64
+   "open_roles": 63
   },
   {
    "company": "Modern Treasury",
@@ -903,19 +903,19 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 450
+   "open_roles": 451
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 181
+   "open_roles": 180
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 222
+   "open_roles": 220
   },
   {
    "company": "Nooks",
@@ -927,7 +927,7 @@
    "company": "Notion",
    "ats": "Ashby",
    "slug": "notion",
-   "open_roles": 171
+   "open_roles": 169
   },
   {
    "company": "Numeric",
@@ -939,13 +939,13 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 906
+   "open_roles": 902
   },
   {
    "company": "Palantir",
    "ats": "Lever",
    "slug": "palantir",
-   "open_roles": 310
+   "open_roles": 311
   },
   {
    "company": "Partiful",
@@ -957,7 +957,7 @@
    "company": "Perplexity",
    "ats": "Ashby",
    "slug": "perplexity",
-   "open_roles": 147
+   "open_roles": 146
   },
   {
    "company": "Persona",
@@ -981,25 +981,25 @@
    "company": "Plaid",
    "ats": "Ashby",
    "slug": "plaid",
-   "open_roles": 135
+   "open_roles": 134
   },
   {
    "company": "Ramp",
    "ats": "Ashby",
    "slug": "ramp",
-   "open_roles": 187
+   "open_roles": 185
   },
   {
    "company": "Replit",
    "ats": "Ashby",
    "slug": "replit",
-   "open_roles": 34
+   "open_roles": 33
   },
   {
    "company": "Rho",
    "ats": "Ashby",
    "slug": "rho",
-   "open_roles": 48
+   "open_roles": 49
   },
   {
    "company": "Rillet",
@@ -1017,13 +1017,13 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 318
+   "open_roles": 304
   },
   {
    "company": "Sardine",
    "ats": "Ashby",
    "slug": "sardine",
-   "open_roles": 33
+   "open_roles": 34
   },
   {
    "company": "Scale AI",
@@ -1035,7 +1035,7 @@
    "company": "Sierra",
    "ats": "Ashby",
    "slug": "sierra",
-   "open_roles": 198
+   "open_roles": 199
   },
   {
    "company": "Sigma Computing",
@@ -1059,7 +1059,7 @@
    "company": "Supabase",
    "ats": "Ashby",
    "slug": "supabase",
-   "open_roles": 80
+   "open_roles": 82
   },
   {
    "company": "Tabs",
@@ -1071,7 +1071,7 @@
    "company": "Temporal",
    "ats": "Ashby",
    "slug": "temporal",
-   "open_roles": 104
+   "open_roles": 102
   },
   {
    "company": "Thera",
@@ -1089,19 +1089,19 @@
    "company": "Vanta",
    "ats": "Ashby",
    "slug": "vanta",
-   "open_roles": 48
+   "open_roles": 46
   },
   {
    "company": "Vercel",
    "ats": "Greenhouse",
    "slug": "vercel",
-   "open_roles": 76
+   "open_roles": 77
   },
   {
    "company": "Writer",
    "ats": "Ashby",
    "slug": "writer",
-   "open_roles": 49
+   "open_roles": 50
   }
  ],
  "missing": [
