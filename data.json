@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:50+00:00",
+ "updated": "2026-12-16T17:00+00:00",
  "postings": [
   {
    "id": "gh-brex-8984570002",
@@ -15,7 +15,7 @@
    "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
    "pay": "$343K\u2013$429K",
    "posted": "2026-12-13",
-   "age_days": 2,
+   "age_days": 3,
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
@@ -175,7 +175,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-09",
-   "age_days": 36,
+   "age_days": 37,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -335,7 +335,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 34,
+   "age_days": 35,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -355,7 +355,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 43,
+   "age_days": 44,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -395,7 +395,7 @@
    "office_quote": "",
    "pay": "$175K\u2013$241K",
    "posted": "2026-10-15",
-   "age_days": 61,
+   "age_days": 62,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -475,7 +475,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 113,
+   "age_days": 114,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -759,13 +759,13 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 164
+   "open_roles": 162
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 720
+   "open_roles": 712
   },
   {
    "company": "Attio",
@@ -807,13 +807,13 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 125
+   "open_roles": 128
   },
   {
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 782
+   "open_roles": 780
   },
   {
    "company": "Datadog",
@@ -855,7 +855,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 341
+   "open_roles": 339
   },
   {
    "company": "Hex",
@@ -873,7 +873,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 334
+   "open_roles": 333
   },
   {
    "company": "Linear",
@@ -903,19 +903,19 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 451
+   "open_roles": 449
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 180
+   "open_roles": 177
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 220
+   "open_roles": 223
   },
   {
    "company": "Nooks",
@@ -939,13 +939,13 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 902
+   "open_roles": 909
   },
   {
    "company": "Palantir",
    "ats": "Lever",
    "slug": "palantir",
-   "open_roles": 311
+   "open_roles": 309
   },
   {
    "company": "Partiful",
@@ -957,7 +957,7 @@
    "company": "Perplexity",
    "ats": "Ashby",
    "slug": "perplexity",
-   "open_roles": 146
+   "open_roles": 145
   },
   {
    "company": "Persona",
@@ -969,7 +969,7 @@
    "company": "Pigment",
    "ats": "Lever",
    "slug": "pigment",
-   "open_roles": 122
+   "open_roles": 121
   },
   {
    "company": "Pinecone",
@@ -987,7 +987,7 @@
    "company": "Ramp",
    "ats": "Ashby",
    "slug": "ramp",
-   "open_roles": 185
+   "open_roles": 183
   },
   {
    "company": "Replit",
@@ -999,7 +999,7 @@
    "company": "Rho",
    "ats": "Ashby",
    "slug": "rho",
-   "open_roles": 49
+   "open_roles": 50
   },
   {
    "company": "Rillet",
@@ -1053,13 +1053,13 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 736
+   "open_roles": 738
   },
   {
    "company": "Supabase",
    "ats": "Ashby",
    "slug": "supabase",
-   "open_roles": 82
+   "open_roles": 81
   },
   {
    "company": "Tabs",
@@ -1071,7 +1071,7 @@
    "company": "Temporal",
    "ats": "Ashby",
    "slug": "temporal",
-   "open_roles": 102
+   "open_roles": 101
   },
   {
    "company": "Thera",
