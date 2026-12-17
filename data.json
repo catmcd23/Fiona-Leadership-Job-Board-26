@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:37+00:00",
+ "updated": "2026-12-17T12:47+00:00",
  "postings": [
   {
    "id": "ab-writer-c7d46df9-2186-4f5b-9bd1-f538a7517542",
@@ -35,7 +35,7 @@
    "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
    "pay": "$343K\u2013$429K",
    "posted": "2026-12-13",
-   "age_days": 3,
+   "age_days": 4,
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
@@ -455,7 +455,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 114,
+   "age_days": 115,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -793,13 +793,13 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 773
+   "open_roles": 775
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 400
+   "open_roles": 402
   },
   {
    "company": "Decagon",
@@ -823,7 +823,7 @@
    "company": "Figma",
    "ats": "Greenhouse",
    "slug": "figma",
-   "open_roles": 154
+   "open_roles": 155
   },
   {
    "company": "Glean",
@@ -853,7 +853,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 330
+   "open_roles": 329
   },
   {
    "company": "Linear",
@@ -889,13 +889,13 @@
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 179
+   "open_roles": 178
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 223
+   "open_roles": 224
   },
   {
    "company": "Nooks",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 898
+   "open_roles": 896
   },
   {
    "company": "Palantir",
@@ -997,7 +997,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 301
+   "open_roles": 302
   },
   {
    "company": "Sardine",
@@ -1009,7 +1009,7 @@
    "company": "Scale AI",
    "ats": "Greenhouse",
    "slug": "scaleai",
-   "open_roles": 162
+   "open_roles": 161
   },
   {
    "company": "Sierra",
@@ -1033,7 +1033,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 737
+   "open_roles": 738
   },
   {
    "company": "Supabase",
@@ -1069,7 +1069,7 @@
    "company": "Vanta",
    "ats": "Ashby",
    "slug": "vanta",
-   "open_roles": 41
+   "open_roles": 39
   },
   {
    "company": "Vercel",
