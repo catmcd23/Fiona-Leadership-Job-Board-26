@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:56+00:00",
+ "updated": "2026-12-17T05:37+00:00",
  "postings": [
   {
    "id": "ab-writer-c7d46df9-2186-4f5b-9bd1-f538a7517542",
@@ -19,7 +19,7 @@
    "stale": false,
    "source": "Ashby",
    "score": 100,
-   "new": true
+   "new": false
   },
   {
    "id": "gh-brex-8984570002",
@@ -55,7 +55,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-12-10",
-   "age_days": 5,
+   "age_days": 6,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -95,7 +95,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-12-01",
-   "age_days": 15,
+   "age_days": 16,
    "stale": false,
    "source": "Ashby",
    "score": 90,
@@ -135,7 +135,7 @@
    "office_quote": "",
    "pay": "$276.5K \u2013 $367.5K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-11-25",
-   "age_days": 21,
+   "age_days": 22,
    "stale": false,
    "source": "Ashby",
    "score": 80,
@@ -175,7 +175,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office - Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-11",
-   "age_days": 34,
+   "age_days": 35,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -235,7 +235,7 @@
    "office_quote": "",
    "pay": "$310K\u2013$360K",
    "posted": "2026-10-23",
-   "age_days": 54,
+   "age_days": 55,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -435,7 +435,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-09-01",
-   "age_days": 106,
+   "age_days": 107,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -495,7 +495,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 133,
+   "age_days": 134,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -515,7 +515,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 133,
+   "age_days": 134,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -535,7 +535,7 @@
    "office_quote": "",
    "pay": "$360K \u2013 $380K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 133,
+   "age_days": 134,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -555,7 +555,7 @@
    "office_quote": "",
    "pay": "$300K \u2013 $345K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 133,
+   "age_days": 134,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -575,7 +575,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 133,
+   "age_days": 134,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -595,7 +595,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 133,
+   "age_days": 134,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -615,7 +615,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K",
    "posted": "2026-07-22",
-   "age_days": 147,
+   "age_days": 148,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -745,7 +745,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 718
+   "open_roles": 719
   },
   {
    "company": "Attio",
@@ -763,7 +763,7 @@
    "company": "Brex",
    "ats": "Greenhouse",
    "slug": "brex",
-   "open_roles": 273
+   "open_roles": 274
   },
   {
    "company": "Campfire",
@@ -793,7 +793,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 778
+   "open_roles": 773
   },
   {
    "company": "Datadog",
@@ -835,7 +835,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 337
+   "open_roles": 333
   },
   {
    "company": "Hex",
@@ -853,7 +853,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 333
+   "open_roles": 330
   },
   {
    "company": "Linear",
@@ -871,7 +871,7 @@
    "company": "Mercury",
    "ats": "Greenhouse",
    "slug": "mercury",
-   "open_roles": 64
+   "open_roles": 65
   },
   {
    "company": "Modern Treasury",
@@ -883,13 +883,13 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 448
+   "open_roles": 449
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 178
+   "open_roles": 179
   },
   {
    "company": "Navan",
@@ -907,7 +907,7 @@
    "company": "Notion",
    "ats": "Ashby",
    "slug": "notion",
-   "open_roles": 170
+   "open_roles": 171
   },
   {
    "company": "Numeric",
@@ -919,7 +919,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 905
+   "open_roles": 898
   },
   {
    "company": "Palantir",
@@ -967,7 +967,7 @@
    "company": "Ramp",
    "ats": "Ashby",
    "slug": "ramp",
-   "open_roles": 186
+   "open_roles": 185
   },
   {
    "company": "Replit",
@@ -997,7 +997,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 302
+   "open_roles": 301
   },
   {
    "company": "Sardine",
@@ -1009,13 +1009,13 @@
    "company": "Scale AI",
    "ats": "Greenhouse",
    "slug": "scaleai",
-   "open_roles": 164
+   "open_roles": 162
   },
   {
    "company": "Sierra",
    "ats": "Ashby",
    "slug": "sierra",
-   "open_roles": 200
+   "open_roles": 199
   },
   {
    "company": "Sigma Computing",
