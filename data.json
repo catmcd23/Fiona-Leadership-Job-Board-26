@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:50+00:00",
+ "updated": "2026-12-19T11:49+00:00",
  "postings": [
   {
    "id": "gh-brex-8984570002",
@@ -15,7 +15,7 @@
    "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
    "pay": "$343K\u2013$429K",
    "posted": "2026-12-13",
-   "age_days": 5,
+   "age_days": 6,
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
@@ -75,7 +75,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-12-01",
-   "age_days": 17,
+   "age_days": 18,
    "stale": false,
    "source": "Ashby",
    "score": 90,
@@ -175,7 +175,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office - Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-11",
-   "age_days": 36,
+   "age_days": 37,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -435,7 +435,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 116,
+   "age_days": 117,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -725,7 +725,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 727
+   "open_roles": 726
   },
   {
    "company": "Attio",
@@ -797,7 +797,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 88
+   "open_roles": 87
   },
   {
    "company": "Figma",
@@ -815,7 +815,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 316
+   "open_roles": 317
   },
   {
    "company": "Hex",
@@ -947,7 +947,7 @@
    "company": "Ramp",
    "ats": "Ashby",
    "slug": "ramp",
-   "open_roles": 179
+   "open_roles": 183
   },
   {
    "company": "Replit",
@@ -1013,7 +1013,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 742
+   "open_roles": 741
   },
   {
    "company": "Supabase",
