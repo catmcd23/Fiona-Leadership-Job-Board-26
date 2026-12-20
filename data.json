@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:55+00:00",
+ "updated": "2026-12-20T17:08+00:00",
  "postings": [
   {
    "id": "gh-brex-8984570002",
@@ -195,7 +195,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-09",
-   "age_days": 40,
+   "age_days": 41,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -315,7 +315,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 38,
+   "age_days": 39,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -335,7 +335,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 47,
+   "age_days": 48,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -355,7 +355,7 @@
    "office_quote": "",
    "pay": "$175K\u2013$241K",
    "posted": "2026-10-15",
-   "age_days": 65,
+   "age_days": 66,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -743,7 +743,7 @@
    "company": "Brex",
    "ats": "Greenhouse",
    "slug": "brex",
-   "open_roles": 283
+   "open_roles": 278
   },
   {
    "company": "Campfire",
@@ -773,7 +773,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 745
+   "open_roles": 744
   },
   {
    "company": "Datadog",
@@ -971,13 +971,13 @@
    "company": "Rogo",
    "ats": "Ashby",
    "slug": "rogo",
-   "open_roles": 100
+   "open_roles": 99
   },
   {
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 312
+   "open_roles": 308
   },
   {
    "company": "Sardine",
@@ -1055,7 +1055,7 @@
    "company": "Vercel",
    "ats": "Greenhouse",
    "slug": "vercel",
-   "open_roles": 82
+   "open_roles": 81
   },
   {
    "company": "Writer",
