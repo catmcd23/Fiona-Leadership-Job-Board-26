@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:40+00:00",
+ "updated": "2026-12-20T11:55+00:00",
  "postings": [
   {
    "id": "gh-brex-8984570002",
@@ -15,7 +15,7 @@
    "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
    "pay": "$343K\u2013$429K",
    "posted": "2026-12-13",
-   "age_days": 6,
+   "age_days": 7,
    "stale": false,
    "source": "Greenhouse",
    "score": 100,
@@ -75,7 +75,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-12-01",
-   "age_days": 18,
+   "age_days": 19,
    "stale": false,
    "source": "Ashby",
    "score": 90,
@@ -175,7 +175,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office - Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-11",
-   "age_days": 37,
+   "age_days": 38,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -435,7 +435,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 117,
+   "age_days": 118,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -725,7 +725,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 727
+   "open_roles": 725
   },
   {
    "company": "Attio",
@@ -899,7 +899,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 906
+   "open_roles": 904
   },
   {
    "company": "Palantir",
