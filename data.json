@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-21T05:07+00:00",
+ "updated": "2026-12-21T14:52+00:00",
  "postings": [
-  {
-   "id": "gh-brex-8984570002",
-   "company": "Brex",
-   "status": "",
-   "title": "Head of Small Business & Startup Sales",
-   "url": "https://www.brex.com/careers/8984570002?gh_jid=8984570002",
-   "category": "Head of Sales",
-   "location": "New York, New York, United States",
-   "tag": "NYC",
-   "office_days": 3,
-   "office": "3 days",
-   "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
-   "pay": "$343K\u2013$429K",
-   "posted": "2026-12-13",
-   "age_days": 7,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 100,
-   "new": false
-  },
   {
    "id": "gh-samsara-8498830",
    "company": "Samsara",
@@ -56,6 +36,26 @@
    "pay": "",
    "posted": "2026-12-17",
    "age_days": 3,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 90,
+   "new": false
+  },
+  {
+   "id": "gh-brex-8984570002",
+   "company": "Brex",
+   "status": "",
+   "title": "Head of Small Business & Startup Sales",
+   "url": "https://www.brex.com/careers/8984570002?gh_jid=8984570002",
+   "category": "Head of Sales",
+   "location": "New York, New York, United States",
+   "tag": "NYC",
+   "office_days": 3,
+   "office": "3 days",
+   "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
+   "pay": "$343K\u2013$429K",
+   "posted": "2026-12-13",
+   "age_days": 8,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -315,7 +315,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 39,
+   "age_days": 40,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -435,7 +435,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 118,
+   "age_days": 119,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -725,7 +725,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 724
+   "open_roles": 722
   },
   {
    "company": "Attio",
@@ -755,7 +755,7 @@
    "company": "Clay",
    "ats": "Ashby",
    "slug": "claylabs",
-   "open_roles": 54
+   "open_roles": 55
   },
   {
    "company": "Cockroach Labs",
@@ -767,19 +767,19 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 135
+   "open_roles": 136
   },
   {
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 745
+   "open_roles": 741
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 392
+   "open_roles": 396
   },
   {
    "company": "Decagon",
@@ -797,7 +797,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 86
+   "open_roles": 83
   },
   {
    "company": "Figma",
@@ -809,13 +809,13 @@
    "company": "Glean",
    "ats": "Greenhouse",
    "slug": "gleanwork",
-   "open_roles": 112
+   "open_roles": 113
   },
   {
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 317
+   "open_roles": 319
   },
   {
    "company": "Hex",
@@ -833,7 +833,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 319
+   "open_roles": 321
   },
   {
    "company": "Linear",
@@ -851,7 +851,7 @@
    "company": "Mercury",
    "ats": "Greenhouse",
    "slug": "mercury",
-   "open_roles": 60
+   "open_roles": 61
   },
   {
    "company": "Modern Treasury",
@@ -863,19 +863,19 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 454
+   "open_roles": 453
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 184
+   "open_roles": 183
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 233
+   "open_roles": 232
   },
   {
    "company": "Nooks",
@@ -899,7 +899,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 905
+   "open_roles": 904
   },
   {
    "company": "Palantir",
@@ -917,7 +917,7 @@
    "company": "Perplexity",
    "ats": "Ashby",
    "slug": "perplexity",
-   "open_roles": 152
+   "open_roles": 151
   },
   {
    "company": "Persona",
@@ -1013,7 +1013,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 739
+   "open_roles": 737
   },
   {
    "company": "Supabase",
@@ -1025,7 +1025,7 @@
    "company": "Tabs",
    "ats": "Ashby",
    "slug": "tabs",
-   "open_roles": 28
+   "open_roles": 29
   },
   {
    "company": "Temporal",
@@ -1049,7 +1049,7 @@
    "company": "Vanta",
    "ats": "Ashby",
    "slug": "vanta",
-   "open_roles": 37
+   "open_roles": 39
   },
   {
    "company": "Vercel",
