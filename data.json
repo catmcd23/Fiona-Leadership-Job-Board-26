@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:44+00:00",
+ "updated": "2026-12-23T13:31+00:00",
  "postings": [
   {
    "id": "gh-samsara-8506429",
@@ -75,7 +75,7 @@
    "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
    "pay": "$343K\u2013$429K",
    "posted": "2026-12-13",
-   "age_days": 9,
+   "age_days": 10,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -455,7 +455,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 120,
+   "age_days": 121,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -833,13 +833,13 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 727
+   "open_roles": 729
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 391
+   "open_roles": 387
   },
   {
    "company": "Decagon",
@@ -875,7 +875,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 322
+   "open_roles": 324
   },
   {
    "company": "Hex",
@@ -893,7 +893,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 315
+   "open_roles": 316
   },
   {
    "company": "Linear",
@@ -923,13 +923,13 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 446
+   "open_roles": 450
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 184
+   "open_roles": 186
   },
   {
    "company": "Navan",
@@ -959,7 +959,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 892
+   "open_roles": 890
   },
   {
    "company": "Palantir",
@@ -989,7 +989,7 @@
    "company": "Pigment",
    "ats": "Lever",
    "slug": "pigment",
-   "open_roles": 118
+   "open_roles": 117
   },
   {
    "company": "Pinecone",
@@ -1031,13 +1031,13 @@
    "company": "Rogo",
    "ats": "Ashby",
    "slug": "rogo",
-   "open_roles": 97
+   "open_roles": 99
   },
   {
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 314
+   "open_roles": 310
   },
   {
    "company": "Sardine",
