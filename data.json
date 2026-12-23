@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-23T13:31+00:00",
+ "updated": "2026-12-23T20:33+00:00",
  "postings": [
+  {
+   "id": "ab-perplexity-d11aa34e-9b71-4246-a528-bc8ee1d87f66",
+   "company": "Perplexity",
+   "status": "",
+   "title": "Regional Sales Director, Enterprise Expansion",
+   "url": "https://jobs.ashbyhq.com/Perplexity/d11aa34e-9b71-4246-a528-bc8ee1d87f66",
+   "category": "Director of Sales",
+   "location": "San Francisco / Austin / New York City",
+   "tag": "NYC",
+   "office_days": null,
+   "office": "Not stated",
+   "office_quote": "",
+   "pay": "$400K \u2013 $450K \u2022 Offers Equity",
+   "posted": "2026-12-23",
+   "age_days": 0,
+   "stale": false,
+   "source": "Ashby",
+   "score": 100,
+   "new": true
+  },
+  {
+   "id": "ab-harvey-d0df031e-23f4-439e-9255-b72e01c04563",
+   "company": "Harvey",
+   "status": "",
+   "title": "Head of SMB Sales, West",
+   "url": "https://jobs.ashbyhq.com/harvey/d0df031e-23f4-439e-9255-b72e01c04563",
+   "category": "Head of Sales",
+   "location": "San Francisco",
+   "tag": "Remote",
+   "office_days": null,
+   "office": "Hybrid (days not stated)",
+   "office_quote": "",
+   "pay": "$425K \u2022 Offers Equity \u2022 OTE 50/50",
+   "posted": "2026-12-23",
+   "age_days": 0,
+   "stale": false,
+   "source": "Ashby",
+   "score": 90,
+   "new": false
+  },
   {
    "id": "gh-samsara-8506429",
    "company": "Samsara",
@@ -15,7 +55,7 @@
    "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
    "pay": "$336K\u2013$420K",
    "posted": "2026-12-21",
-   "age_days": 1,
+   "age_days": 2,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -115,7 +155,7 @@
    "office_quote": "",
    "pay": "$275K\u2013$350K",
    "posted": "2026-11-25",
-   "age_days": 27,
+   "age_days": 28,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -215,7 +255,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-09",
-   "age_days": 43,
+   "age_days": 44,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -235,7 +275,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-03",
-   "age_days": 49,
+   "age_days": 50,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -335,7 +375,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 41,
+   "age_days": 42,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -355,7 +395,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 50,
+   "age_days": 51,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -375,7 +415,7 @@
    "office_quote": "",
    "pay": "$175K\u2013$241K",
    "posted": "2026-10-15",
-   "age_days": 68,
+   "age_days": 69,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -395,7 +435,7 @@
    "office_quote": "",
    "pay": "$318K\u2013$425K",
    "posted": "2026-09-08",
-   "age_days": 105,
+   "age_days": 106,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -415,7 +455,7 @@
    "office_quote": "",
    "pay": "$236K\u2013$315K",
    "posted": "2026-09-02",
-   "age_days": 111,
+   "age_days": 112,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -475,7 +515,7 @@
    "office_quote": "Decagon is a fully in person company based in our New York office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-20",
-   "age_days": 124,
+   "age_days": 125,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -695,9 +735,29 @@
    "office_quote": "",
    "pay": "$390K\u2013$400K",
    "posted": "2026-01-23",
-   "age_days": 333,
+   "age_days": 334,
    "stale": true,
    "source": "Lever",
+   "score": 40,
+   "new": false
+  },
+  {
+   "id": "gh-samsara-7554859",
+   "company": "Samsara",
+   "status": "",
+   "title": "Regional Sales Director, Enterprise Select (Southeast)",
+   "url": "https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859",
+   "category": "Director of Sales",
+   "location": "Remote - TN",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
+   "pay": "$336K\u2013$420K",
+   "posted": "2026-01-21",
+   "age_days": 336,
+   "stale": true,
+   "source": "Greenhouse",
    "score": 40,
    "new": false
   },
@@ -715,7 +775,7 @@
    "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
    "pay": "$336K\u2013$420K",
    "posted": "2026-01-21",
-   "age_days": 335,
+   "age_days": 336,
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
@@ -735,27 +795,7 @@
    "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
    "pay": "$336K\u2013$420K",
    "posted": "2026-01-21",
-   "age_days": 335,
-   "stale": true,
-   "source": "Greenhouse",
-   "score": 40,
-   "new": false
-  },
-  {
-   "id": "gh-samsara-7554859",
-   "company": "Samsara",
-   "status": "",
-   "title": "Regional Sales Director, Enterprise Select (Southeast)",
-   "url": "https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859",
-   "category": "Director of Sales",
-   "location": "Remote - TN",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
-   "pay": "$336K\u2013$420K",
-   "posted": "2026-01-21",
-   "age_days": 335,
+   "age_days": 336,
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
@@ -779,37 +819,37 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 163
+   "open_roles": 157
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 737
+   "open_roles": 735
   },
   {
    "company": "Attio",
    "ats": "Ashby",
    "slug": "attio",
-   "open_roles": 24
+   "open_roles": 25
   },
   {
    "company": "Baseten",
    "ats": "Ashby",
    "slug": "baseten",
-   "open_roles": 115
+   "open_roles": 116
   },
   {
    "company": "Brex",
    "ats": "Greenhouse",
    "slug": "brex",
-   "open_roles": 279
+   "open_roles": 281
   },
   {
    "company": "Campfire",
    "ats": "Ashby",
    "slug": "campfire",
-   "open_roles": 42
+   "open_roles": 41
   },
   {
    "company": "Clay",
@@ -827,19 +867,19 @@
    "company": "Cohere",
    "ats": "Ashby",
    "slug": "cohere",
-   "open_roles": 137
+   "open_roles": 140
   },
   {
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 729
+   "open_roles": 725
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 387
+   "open_roles": 380
   },
   {
    "company": "Decagon",
@@ -869,49 +909,49 @@
    "company": "Glean",
    "ats": "Greenhouse",
    "slug": "gleanwork",
-   "open_roles": 113
+   "open_roles": 110
   },
   {
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 324
+   "open_roles": 323
   },
   {
    "company": "Hex",
    "ats": "Ashby",
    "slug": "hex",
-   "open_roles": 42
+   "open_roles": 40
   },
   {
    "company": "Kombo",
    "ats": "Ashby",
    "slug": "kombo",
-   "open_roles": 24
+   "open_roles": 23
   },
   {
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 316
+   "open_roles": 321
   },
   {
    "company": "Linear",
    "ats": "Ashby",
    "slug": "linear",
-   "open_roles": 33
+   "open_roles": 30
   },
   {
    "company": "Lovable",
    "ats": "Ashby",
    "slug": "lovable",
-   "open_roles": 76
+   "open_roles": 72
   },
   {
    "company": "Mercury",
    "ats": "Greenhouse",
    "slug": "mercury",
-   "open_roles": 56
+   "open_roles": 55
   },
   {
    "company": "Modern Treasury",
@@ -923,19 +963,19 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 450
+   "open_roles": 445
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 186
+   "open_roles": 187
   },
   {
    "company": "Navan",
    "ats": "Greenhouse",
    "slug": "tripactions",
-   "open_roles": 230
+   "open_roles": 233
   },
   {
    "company": "Nooks",
@@ -947,7 +987,7 @@
    "company": "Notion",
    "ats": "Ashby",
    "slug": "notion",
-   "open_roles": 174
+   "open_roles": 175
   },
   {
    "company": "Numeric",
@@ -959,7 +999,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 890
+   "open_roles": 888
   },
   {
    "company": "Palantir",
@@ -977,7 +1017,7 @@
    "company": "Perplexity",
    "ats": "Ashby",
    "slug": "perplexity",
-   "open_roles": 148
+   "open_roles": 152
   },
   {
    "company": "Persona",
@@ -995,19 +1035,19 @@
    "company": "Pinecone",
    "ats": "Ashby",
    "slug": "pinecone",
-   "open_roles": 8
+   "open_roles": 10
   },
   {
    "company": "Plaid",
    "ats": "Ashby",
    "slug": "plaid",
-   "open_roles": 127
+   "open_roles": 126
   },
   {
    "company": "Ramp",
    "ats": "Ashby",
    "slug": "ramp",
-   "open_roles": 180
+   "open_roles": 178
   },
   {
    "company": "Replit",
@@ -1037,7 +1077,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 310
+   "open_roles": 307
   },
   {
    "company": "Sardine",
@@ -1049,7 +1089,7 @@
    "company": "Scale AI",
    "ats": "Greenhouse",
    "slug": "scaleai",
-   "open_roles": 151
+   "open_roles": 148
   },
   {
    "company": "Sierra",
@@ -1061,7 +1101,7 @@
    "company": "Sigma Computing",
    "ats": "Greenhouse",
    "slug": "sigmacomputing",
-   "open_roles": 75
+   "open_roles": 79
   },
   {
    "company": "Spade",
@@ -1073,13 +1113,13 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 727
+   "open_roles": 726
   },
   {
    "company": "Supabase",
    "ats": "Ashby",
    "slug": "supabase",
-   "open_roles": 80
+   "open_roles": 78
   },
   {
    "company": "Tabs",
@@ -1091,7 +1131,7 @@
    "company": "Temporal",
    "ats": "Ashby",
    "slug": "temporal",
-   "open_roles": 97
+   "open_roles": 98
   },
   {
    "company": "Thera",
@@ -1109,7 +1149,7 @@
    "company": "Vanta",
    "ats": "Ashby",
    "slug": "vanta",
-   "open_roles": 38
+   "open_roles": 39
   },
   {
    "company": "Vercel",
@@ -1121,7 +1161,7 @@
    "company": "Writer",
    "ats": "Ashby",
    "slug": "writer",
-   "open_roles": 45
+   "open_roles": 44
   }
  ],
  "missing": [
