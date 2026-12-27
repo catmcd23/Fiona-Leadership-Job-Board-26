@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:58+00:00",
+ "updated": "2026-12-27T19:34+00:00",
  "postings": [
   {
    "id": "ab-lovable-c181ff23-7cb5-4fbd-869a-3290ab7cf76d",
@@ -15,7 +15,7 @@
    "office_quote": "",
    "pay": "$340K \u2013 $495K \u2022 Offers Equity",
    "posted": "2026-12-24",
-   "age_days": 2,
+   "age_days": 3,
    "stale": false,
    "source": "Ashby",
    "score": 100,
@@ -55,7 +55,7 @@
    "office_quote": "",
    "pay": "$425K \u2022 Offers Equity \u2022 OTE 50/50",
    "posted": "2026-12-23",
-   "age_days": 3,
+   "age_days": 4,
    "stale": false,
    "source": "Ashby",
    "score": 90,
@@ -75,7 +75,7 @@
    "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
    "pay": "$336K\u2013$420K",
    "posted": "2026-12-21",
-   "age_days": 5,
+   "age_days": 6,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -235,7 +235,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-09",
-   "age_days": 47,
+   "age_days": 48,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -255,7 +255,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-03",
-   "age_days": 53,
+   "age_days": 54,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -395,7 +395,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 45,
+   "age_days": 46,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -415,7 +415,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 54,
+   "age_days": 55,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -435,7 +435,7 @@
    "office_quote": "",
    "pay": "$175K\u2013$241K",
    "posted": "2026-10-15",
-   "age_days": 72,
+   "age_days": 73,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -455,7 +455,7 @@
    "office_quote": "",
    "pay": "$318K\u2013$425K",
    "posted": "2026-09-08",
-   "age_days": 109,
+   "age_days": 110,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -475,7 +475,7 @@
    "office_quote": "",
    "pay": "$236K\u2013$315K",
    "posted": "2026-09-02",
-   "age_days": 115,
+   "age_days": 116,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -535,7 +535,7 @@
    "office_quote": "Decagon is a fully in person company based in our New York office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-20",
-   "age_days": 128,
+   "age_days": 129,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -762,13 +762,13 @@
    "new": false
   },
   {
-   "id": "gh-samsara-7554859",
+   "id": "gh-samsara-7554866",
    "company": "Samsara",
    "status": "",
    "title": "Regional Sales Director, Enterprise Select (Southeast)",
-   "url": "https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859",
+   "url": "https://www.samsara.com/company/careers/roles/7554866?gh_jid=7554866",
    "category": "Director of Sales",
-   "location": "Remote - TN",
+   "location": "Remote - KY",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -802,13 +802,13 @@
    "new": false
   },
   {
-   "id": "gh-samsara-7554866",
+   "id": "gh-samsara-7554859",
    "company": "Samsara",
    "status": "",
    "title": "Regional Sales Director, Enterprise Select (Southeast)",
-   "url": "https://www.samsara.com/company/careers/roles/7554866?gh_jid=7554866",
+   "url": "https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859",
    "category": "Director of Sales",
-   "location": "Remote - KY",
+   "location": "Remote - TN",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -893,7 +893,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 717
+   "open_roles": 716
   },
   {
    "company": "Datadog",
@@ -1019,7 +1019,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 878
+   "open_roles": 877
   },
   {
    "company": "Palantir",
@@ -1097,7 +1097,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 320
+   "open_roles": 321
   },
   {
    "company": "Sardine",
@@ -1133,7 +1133,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 721
+   "open_roles": 722
   },
   {
    "company": "Supabase",
