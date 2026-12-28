@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:52+00:00",
+ "updated": "2026-12-28T11:07+00:00",
  "postings": [
   {
    "id": "ab-lovable-c181ff23-7cb5-4fbd-869a-3290ab7cf76d",
@@ -95,7 +95,7 @@
    "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
    "pay": "$343K\u2013$429K",
    "posted": "2026-12-13",
-   "age_days": 14,
+   "age_days": 15,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -115,7 +115,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-12-01",
-   "age_days": 26,
+   "age_days": 27,
    "stale": false,
    "source": "Ashby",
    "score": 90,
@@ -215,7 +215,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office - Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-11",
-   "age_days": 45,
+   "age_days": 46,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -275,7 +275,7 @@
    "office_quote": "",
    "pay": "$310K\u2013$360K",
    "posted": "2026-10-23",
-   "age_days": 65,
+   "age_days": 66,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -295,7 +295,7 @@
    "office_quote": "",
    "pay": "$276.5K \u2013 $367.5K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-11-25",
-   "age_days": 32,
+   "age_days": 33,
    "stale": false,
    "source": "Ashby",
    "score": 70,
@@ -495,7 +495,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-09-01",
-   "age_days": 117,
+   "age_days": 118,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -515,7 +515,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 125,
+   "age_days": 126,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -555,7 +555,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 144,
+   "age_days": 145,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -575,7 +575,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 144,
+   "age_days": 145,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -595,7 +595,7 @@
    "office_quote": "",
    "pay": "$360K \u2013 $380K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 144,
+   "age_days": 145,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -615,7 +615,7 @@
    "office_quote": "",
    "pay": "$300K \u2013 $345K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 144,
+   "age_days": 145,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -635,7 +635,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 144,
+   "age_days": 145,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -655,7 +655,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 144,
+   "age_days": 145,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -675,7 +675,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K",
    "posted": "2026-07-22",
-   "age_days": 158,
+   "age_days": 159,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -762,13 +762,13 @@
    "new": false
   },
   {
-   "id": "gh-samsara-7554864",
+   "id": "gh-samsara-7554859",
    "company": "Samsara",
    "status": "",
    "title": "Regional Sales Director, Enterprise Select (Southeast)",
-   "url": "https://www.samsara.com/company/careers/roles/7554864?gh_jid=7554864",
+   "url": "https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859",
    "category": "Director of Sales",
-   "location": "Remote - FL",
+   "location": "Remote - TN",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -802,13 +802,13 @@
    "new": false
   },
   {
-   "id": "gh-samsara-7554859",
+   "id": "gh-samsara-7554864",
    "company": "Samsara",
    "status": "",
    "title": "Regional Sales Director, Enterprise Select (Southeast)",
-   "url": "https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859",
+   "url": "https://www.samsara.com/company/careers/roles/7554864?gh_jid=7554864",
    "category": "Director of Sales",
-   "location": "Remote - TN",
+   "location": "Remote - FL",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -839,13 +839,13 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 157
+   "open_roles": 156
   },
   {
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 738
+   "open_roles": 737
   },
   {
    "company": "Attio",
@@ -899,7 +899,7 @@
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 375
+   "open_roles": 374
   },
   {
    "company": "Decagon",
@@ -917,7 +917,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 64
+   "open_roles": 63
   },
   {
    "company": "Figma",
@@ -935,7 +935,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 329
+   "open_roles": 328
   },
   {
    "company": "Hex",
@@ -983,13 +983,13 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 441
+   "open_roles": 440
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 187
+   "open_roles": 186
   },
   {
    "company": "Navan",
@@ -1097,7 +1097,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 319
+   "open_roles": 321
   },
   {
    "company": "Sardine",
@@ -1109,7 +1109,7 @@
    "company": "Scale AI",
    "ats": "Greenhouse",
    "slug": "scaleai",
-   "open_roles": 150
+   "open_roles": 151
   },
   {
    "company": "Sierra",
@@ -1133,7 +1133,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 722
+   "open_roles": 721
   },
   {
    "company": "Supabase",
