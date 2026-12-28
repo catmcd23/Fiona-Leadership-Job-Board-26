@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:07+00:00",
+ "updated": "2026-12-28T22:17+00:00",
  "postings": [
   {
    "id": "ab-lovable-c181ff23-7cb5-4fbd-869a-3290ab7cf76d",
@@ -15,7 +15,7 @@
    "office_quote": "",
    "pay": "$340K \u2013 $495K \u2022 Offers Equity",
    "posted": "2026-12-24",
-   "age_days": 3,
+   "age_days": 4,
    "stale": false,
    "source": "Ashby",
    "score": 100,
@@ -35,7 +35,7 @@
    "office_quote": "",
    "pay": "$400K \u2013 $450K \u2022 Offers Equity",
    "posted": "2026-12-23",
-   "age_days": 4,
+   "age_days": 5,
    "stale": false,
    "source": "Ashby",
    "score": 100,
@@ -55,7 +55,7 @@
    "office_quote": "",
    "pay": "$425K \u2022 Offers Equity \u2022 OTE 50/50",
    "posted": "2026-12-23",
-   "age_days": 4,
+   "age_days": 5,
    "stale": false,
    "source": "Ashby",
    "score": 90,
@@ -75,7 +75,7 @@
    "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
    "pay": "$336K\u2013$420K",
    "posted": "2026-12-21",
-   "age_days": 6,
+   "age_days": 7,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -135,7 +135,7 @@
    "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
    "pay": "",
    "posted": "2026-12-17",
-   "age_days": 10,
+   "age_days": 11,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -155,7 +155,7 @@
    "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
    "pay": "",
    "posted": "2026-12-17",
-   "age_days": 10,
+   "age_days": 11,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -195,7 +195,7 @@
    "office_quote": "",
    "pay": "$275K\u2013$350K",
    "posted": "2026-11-25",
-   "age_days": 32,
+   "age_days": 33,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -235,7 +235,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-09",
-   "age_days": 48,
+   "age_days": 49,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -255,7 +255,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office\u2014Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-03",
-   "age_days": 54,
+   "age_days": 55,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -322,46 +322,6 @@
    "new": false
   },
   {
-   "id": "gh-stripe-8382002",
-   "company": "Stripe",
-   "status": "",
-   "title": "Head of Enterprise Sales, Marketplaces",
-   "url": "https://stripe.com/jobs/search?gh_jid=8382002",
-   "category": "Head of Sales",
-   "location": "US-Chicago, US-Seattle, US-San Francisco, US-Remote",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-11-13",
-   "age_days": 44,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "gh-stripe-8382000",
-   "company": "Stripe",
-   "status": "",
-   "title": "Head of Enterprise Sales, West",
-   "url": "https://stripe.com/jobs/search?gh_jid=8382000",
-   "category": "Head of Sales",
-   "location": "San Francisco, Seattle, Chicago or Remote",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "",
-   "pay": "",
-   "posted": "2026-11-13",
-   "age_days": 44,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 70,
-   "new": false
-  },
-  {
    "id": "gh-samsara-8353780",
    "company": "Samsara",
    "status": "",
@@ -382,6 +342,46 @@
    "new": false
   },
   {
+   "id": "gh-stripe-8382002",
+   "company": "Stripe",
+   "status": "",
+   "title": "Head of Enterprise Sales, Marketplaces",
+   "url": "https://stripe.com/jobs/search?gh_jid=8382002",
+   "category": "Head of Sales",
+   "location": "US-Chicago, US-Seattle, US-San Francisco, US-Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-11-13",
+   "age_days": 45,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 70,
+   "new": false
+  },
+  {
+   "id": "gh-stripe-8382000",
+   "company": "Stripe",
+   "status": "",
+   "title": "Head of Enterprise Sales, West",
+   "url": "https://stripe.com/jobs/search?gh_jid=8382000",
+   "category": "Head of Sales",
+   "location": "San Francisco, Seattle, Chicago or Remote",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "",
+   "pay": "",
+   "posted": "2026-11-13",
+   "age_days": 45,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 70,
+   "new": false
+  },
+  {
    "id": "gh-datadog-8368886",
    "company": "Datadog",
    "status": "",
@@ -395,7 +395,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 46,
+   "age_days": 47,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -415,7 +415,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 55,
+   "age_days": 56,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -435,7 +435,7 @@
    "office_quote": "",
    "pay": "$175K\u2013$241K",
    "posted": "2026-10-15",
-   "age_days": 73,
+   "age_days": 74,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -455,7 +455,7 @@
    "office_quote": "",
    "pay": "$318K\u2013$425K",
    "posted": "2026-09-08",
-   "age_days": 110,
+   "age_days": 111,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -475,7 +475,7 @@
    "office_quote": "",
    "pay": "$236K\u2013$315K",
    "posted": "2026-09-02",
-   "age_days": 116,
+   "age_days": 117,
    "stale": true,
    "source": "Greenhouse",
    "score": 50,
@@ -535,7 +535,7 @@
    "office_quote": "Decagon is a fully in person company based in our New York office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-20",
-   "age_days": 129,
+   "age_days": 130,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -755,9 +755,29 @@
    "office_quote": "",
    "pay": "$390K\u2013$400K",
    "posted": "2026-01-23",
-   "age_days": 338,
+   "age_days": 339,
    "stale": true,
    "source": "Lever",
+   "score": 40,
+   "new": false
+  },
+  {
+   "id": "gh-samsara-7554864",
+   "company": "Samsara",
+   "status": "",
+   "title": "Regional Sales Director, Enterprise Select (Southeast)",
+   "url": "https://www.samsara.com/company/careers/roles/7554864?gh_jid=7554864",
+   "category": "Director of Sales",
+   "location": "Remote - FL",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
+   "pay": "$336K\u2013$420K",
+   "posted": "2026-01-21",
+   "age_days": 341,
+   "stale": true,
+   "source": "Greenhouse",
    "score": 40,
    "new": false
   },
@@ -775,7 +795,7 @@
    "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
    "pay": "$336K\u2013$420K",
    "posted": "2026-01-21",
-   "age_days": 340,
+   "age_days": 341,
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
@@ -795,27 +815,7 @@
    "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
    "pay": "$336K\u2013$420K",
    "posted": "2026-01-21",
-   "age_days": 340,
-   "stale": true,
-   "source": "Greenhouse",
-   "score": 40,
-   "new": false
-  },
-  {
-   "id": "gh-samsara-7554864",
-   "company": "Samsara",
-   "status": "",
-   "title": "Regional Sales Director, Enterprise Select (Southeast)",
-   "url": "https://www.samsara.com/company/careers/roles/7554864?gh_jid=7554864",
-   "category": "Director of Sales",
-   "location": "Remote - FL",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
-   "pay": "$336K\u2013$420K",
-   "posted": "2026-01-21",
-   "age_days": 340,
+   "age_days": 341,
    "stale": true,
    "source": "Greenhouse",
    "score": 40,
@@ -833,7 +833,7 @@
    "company": "Alloy",
    "ats": "Greenhouse",
    "slug": "alloy",
-   "open_roles": 28
+   "open_roles": 27
   },
   {
    "company": "AlphaSense",
@@ -845,7 +845,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 737
+   "open_roles": 738
   },
   {
    "company": "Attio",
@@ -893,7 +893,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 716
+   "open_roles": 701
   },
   {
    "company": "Datadog",
@@ -905,7 +905,7 @@
    "company": "Decagon",
    "ats": "Ashby",
    "slug": "decagon",
-   "open_roles": 87
+   "open_roles": 86
   },
   {
    "company": "Drata",
@@ -917,7 +917,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 63
+   "open_roles": 65
   },
   {
    "company": "Figma",
@@ -935,7 +935,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 328
+   "open_roles": 323
   },
   {
    "company": "Hex",
@@ -953,13 +953,13 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 325
+   "open_roles": 324
   },
   {
    "company": "Linear",
    "ats": "Ashby",
    "slug": "linear",
-   "open_roles": 30
+   "open_roles": 31
   },
   {
    "company": "Lovable",
@@ -983,13 +983,13 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 440
+   "open_roles": 436
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 186
+   "open_roles": 188
   },
   {
    "company": "Navan",
@@ -1019,7 +1019,7 @@
    "company": "OpenAI",
    "ats": "Ashby",
    "slug": "openai",
-   "open_roles": 877
+   "open_roles": 874
   },
   {
    "company": "Palantir",
@@ -1079,7 +1079,7 @@
    "company": "Rho",
    "ats": "Ashby",
    "slug": "rho",
-   "open_roles": 43
+   "open_roles": 42
   },
   {
    "company": "Rillet",
@@ -1097,13 +1097,13 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 321
+   "open_roles": 319
   },
   {
    "company": "Sardine",
    "ats": "Ashby",
    "slug": "sardine",
-   "open_roles": 36
+   "open_roles": 34
   },
   {
    "company": "Scale AI",
@@ -1139,7 +1139,7 @@
    "company": "Supabase",
    "ats": "Ashby",
    "slug": "supabase",
-   "open_roles": 77
+   "open_roles": 76
   },
   {
    "company": "Tabs",
