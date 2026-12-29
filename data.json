@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:17+00:00",
+ "updated": "2026-12-29T06:51+00:00",
  "postings": [
   {
    "id": "ab-lovable-c181ff23-7cb5-4fbd-869a-3290ab7cf76d",
@@ -95,7 +95,7 @@
    "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
    "pay": "$343K\u2013$429K",
    "posted": "2026-12-13",
-   "age_days": 15,
+   "age_days": 16,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -115,7 +115,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-12-01",
-   "age_days": 27,
+   "age_days": 28,
    "stale": false,
    "source": "Ashby",
    "score": 90,
@@ -175,7 +175,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-12-10",
-   "age_days": 17,
+   "age_days": 18,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -215,7 +215,7 @@
    "office_quote": "We currently require a minimum of three days per week in the office - Monday, Wednesday, and Thursday.",
    "pay": "$316K\u2013$395K",
    "posted": "2026-11-11",
-   "age_days": 46,
+   "age_days": 47,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -275,7 +275,7 @@
    "office_quote": "",
    "pay": "$310K\u2013$360K",
    "posted": "2026-10-23",
-   "age_days": 66,
+   "age_days": 67,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -295,7 +295,7 @@
    "office_quote": "",
    "pay": "$276.5K \u2013 $367.5K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-11-25",
-   "age_days": 33,
+   "age_days": 34,
    "stale": false,
    "source": "Ashby",
    "score": 70,
@@ -315,29 +315,9 @@
    "office_quote": "Decagon is a fully in person company based in our Boston office.",
    "pay": "$336K \u2013 $420K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-11-23",
-   "age_days": 34,
+   "age_days": 35,
    "stale": false,
    "source": "Ashby",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "gh-samsara-8353780",
-   "company": "Samsara",
-   "status": "",
-   "title": "AVP, Federal Sales",
-   "url": "https://www.samsara.com/company/careers/roles/8353780?gh_jid=8353780",
-   "category": "VP of Sales",
-   "location": "Remote - US",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
-   "pay": "$440K\u2013$550K",
-   "posted": "2026-11-13",
-   "age_days": 44,
-   "stale": false,
-   "source": "Greenhouse",
    "score": 70,
    "new": false
   },
@@ -374,6 +354,26 @@
    "office": "Remote",
    "office_quote": "",
    "pay": "",
+   "posted": "2026-11-13",
+   "age_days": 45,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 70,
+   "new": false
+  },
+  {
+   "id": "gh-samsara-8353780",
+   "company": "Samsara",
+   "status": "",
+   "title": "AVP, Federal Sales",
+   "url": "https://www.samsara.com/company/careers/roles/8353780?gh_jid=8353780",
+   "category": "VP of Sales",
+   "location": "Remote - US",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
+   "pay": "$440K\u2013$550K",
    "posted": "2026-11-13",
    "age_days": 45,
    "stale": false,
@@ -495,7 +495,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-09-01",
-   "age_days": 118,
+   "age_days": 119,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -555,7 +555,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 145,
+   "age_days": 146,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -575,7 +575,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 145,
+   "age_days": 146,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -595,7 +595,7 @@
    "office_quote": "",
    "pay": "$360K \u2013 $380K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 145,
+   "age_days": 146,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -615,7 +615,7 @@
    "office_quote": "",
    "pay": "$300K \u2013 $345K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 145,
+   "age_days": 146,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -635,7 +635,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 145,
+   "age_days": 146,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -655,7 +655,7 @@
    "office_quote": "",
    "pay": "$280K \u2013 $315K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-08-05",
-   "age_days": 145,
+   "age_days": 146,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -675,7 +675,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K",
    "posted": "2026-07-22",
-   "age_days": 159,
+   "age_days": 160,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -695,7 +695,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-07-10",
-   "age_days": 170,
+   "age_days": 171,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -715,7 +715,7 @@
    "office_quote": "",
    "pay": "$315K \u2013 $325K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-07-10",
-   "age_days": 170,
+   "age_days": 171,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -735,7 +735,7 @@
    "office_quote": "",
    "pay": "$450K \u2013 $470K \u2022 Offers Equity \u2022 Offers Commission",
    "posted": "2026-01-16",
-   "age_days": 345,
+   "age_days": 346,
    "stale": true,
    "source": "Ashby",
    "score": 50,
@@ -762,13 +762,13 @@
    "new": false
   },
   {
-   "id": "gh-samsara-7554864",
+   "id": "gh-samsara-7554866",
    "company": "Samsara",
    "status": "",
    "title": "Regional Sales Director, Enterprise Select (Southeast)",
-   "url": "https://www.samsara.com/company/careers/roles/7554864?gh_jid=7554864",
+   "url": "https://www.samsara.com/company/careers/roles/7554866?gh_jid=7554866",
    "category": "Director of Sales",
-   "location": "Remote - FL",
+   "location": "Remote - KY",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -802,13 +802,13 @@
    "new": false
   },
   {
-   "id": "gh-samsara-7554866",
+   "id": "gh-samsara-7554864",
    "company": "Samsara",
    "status": "",
    "title": "Regional Sales Director, Enterprise Select (Southeast)",
-   "url": "https://www.samsara.com/company/careers/roles/7554866?gh_jid=7554866",
+   "url": "https://www.samsara.com/company/careers/roles/7554864?gh_jid=7554864",
    "category": "Director of Sales",
-   "location": "Remote - KY",
+   "location": "Remote - FL",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -833,7 +833,7 @@
    "company": "Alloy",
    "ats": "Greenhouse",
    "slug": "alloy",
-   "open_roles": 27
+   "open_roles": 28
   },
   {
    "company": "AlphaSense",
@@ -845,7 +845,7 @@
    "company": "Anthropic",
    "ats": "Greenhouse",
    "slug": "anthropic",
-   "open_roles": 738
+   "open_roles": 737
   },
   {
    "company": "Attio",
@@ -893,13 +893,13 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 701
+   "open_roles": 699
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 374
+   "open_roles": 375
   },
   {
    "company": "Decagon",
@@ -935,7 +935,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 323
+   "open_roles": 324
   },
   {
    "company": "Hex",
@@ -953,7 +953,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 324
+   "open_roles": 323
   },
   {
    "company": "Linear",
@@ -1091,13 +1091,13 @@
    "company": "Rogo",
    "ats": "Ashby",
    "slug": "rogo",
-   "open_roles": 99
+   "open_roles": 100
   },
   {
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 319
+   "open_roles": 317
   },
   {
    "company": "Sardine",
@@ -1133,7 +1133,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 721
+   "open_roles": 720
   },
   {
    "company": "Supabase",
@@ -1151,7 +1151,7 @@
    "company": "Temporal",
    "ats": "Ashby",
    "slug": "temporal",
-   "open_roles": 98
+   "open_roles": 97
   },
   {
    "company": "Thera",
