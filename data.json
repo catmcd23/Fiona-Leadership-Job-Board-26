@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:51+00:00",
+ "updated": "2026-12-29T17:05+00:00",
  "postings": [
   {
    "id": "ab-lovable-c181ff23-7cb5-4fbd-869a-3290ab7cf76d",
@@ -15,7 +15,7 @@
    "office_quote": "",
    "pay": "$340K \u2013 $495K \u2022 Offers Equity",
    "posted": "2026-12-24",
-   "age_days": 4,
+   "age_days": 5,
    "stale": false,
    "source": "Ashby",
    "score": 100,
@@ -62,26 +62,6 @@
    "new": false
   },
   {
-   "id": "gh-samsara-8506429",
-   "company": "Samsara",
-   "status": "",
-   "title": "Regional Sales Director, Enterprise Select (MidWest)",
-   "url": "https://www.samsara.com/company/careers/roles/8506429?gh_jid=8506429",
-   "category": "Director of Sales",
-   "location": "Remote - Chicago; Remote - US",
-   "tag": "Remote",
-   "office_days": 0,
-   "office": "Remote",
-   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
-   "pay": "$336K\u2013$420K",
-   "posted": "2026-12-21",
-   "age_days": 7,
-   "stale": false,
-   "source": "Greenhouse",
-   "score": 90,
-   "new": false
-  },
-  {
    "id": "gh-brex-8984570002",
    "company": "Brex",
    "status": "",
@@ -119,6 +99,26 @@
    "stale": false,
    "source": "Ashby",
    "score": 90,
+   "new": false
+  },
+  {
+   "id": "gh-samsara-8506429",
+   "company": "Samsara",
+   "status": "",
+   "title": "Regional Sales Director, Enterprise Select (MidWest)",
+   "url": "https://www.samsara.com/company/careers/roles/8506429?gh_jid=8506429",
+   "category": "Director of Sales",
+   "location": "Remote - Chicago; Remote - US",
+   "tag": "Remote",
+   "office_days": 0,
+   "office": "Remote",
+   "office_quote": "Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely.",
+   "pay": "$336K\u2013$420K",
+   "posted": "2026-12-21",
+   "age_days": 8,
+   "stale": false,
+   "source": "Greenhouse",
+   "score": 80,
    "new": false
   },
   {
@@ -235,7 +235,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-09",
-   "age_days": 49,
+   "age_days": 50,
    "stale": false,
    "source": "Greenhouse",
    "score": 80,
@@ -395,7 +395,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 47,
+   "age_days": 48,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -415,7 +415,7 @@
    "office_quote": "",
    "pay": "$165K\u2013$220K",
    "posted": "2026-11-02",
-   "age_days": 56,
+   "age_days": 57,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -435,7 +435,7 @@
    "office_quote": "",
    "pay": "$175K\u2013$241K",
    "posted": "2026-10-15",
-   "age_days": 74,
+   "age_days": 75,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -515,7 +515,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 126,
+   "age_days": 127,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -833,13 +833,13 @@
    "company": "Alloy",
    "ats": "Greenhouse",
    "slug": "alloy",
-   "open_roles": 28
+   "open_roles": 27
   },
   {
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 156
+   "open_roles": 155
   },
   {
    "company": "Anthropic",
@@ -893,7 +893,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 699
+   "open_roles": 690
   },
   {
    "company": "Datadog",
@@ -917,7 +917,7 @@
    "company": "ElevenLabs",
    "ats": "Ashby",
    "slug": "elevenlabs",
-   "open_roles": 65
+   "open_roles": 67
   },
   {
    "company": "Figma",
@@ -929,7 +929,7 @@
    "company": "Glean",
    "ats": "Greenhouse",
    "slug": "gleanwork",
-   "open_roles": 111
+   "open_roles": 112
   },
   {
    "company": "Harvey",
@@ -953,7 +953,7 @@
    "company": "Legora",
    "ats": "Ashby",
    "slug": "legora",
-   "open_roles": 323
+   "open_roles": 325
   },
   {
    "company": "Linear",
@@ -983,13 +983,13 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 436
+   "open_roles": 433
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 188
+   "open_roles": 187
   },
   {
    "company": "Navan",
@@ -1061,7 +1061,7 @@
    "company": "Plaid",
    "ats": "Ashby",
    "slug": "plaid",
-   "open_roles": 126
+   "open_roles": 124
   },
   {
    "company": "Ramp",
@@ -1133,7 +1133,7 @@
    "company": "Stripe",
    "ats": "Greenhouse",
    "slug": "stripe",
-   "open_roles": 720
+   "open_roles": 719
   },
   {
    "company": "Supabase",
