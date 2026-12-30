@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:55+00:00",
+ "updated": "2026-12-30T13:59+00:00",
  "postings": [
   {
    "id": "ab-lovable-c181ff23-7cb5-4fbd-869a-3290ab7cf76d",
@@ -75,7 +75,7 @@
    "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
    "pay": "$343K\u2013$429K",
    "posted": "2026-12-13",
-   "age_days": 16,
+   "age_days": 17,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -515,7 +515,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 127,
+   "age_days": 128,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -762,13 +762,13 @@
    "new": false
   },
   {
-   "id": "gh-samsara-7554866",
+   "id": "gh-samsara-7554859",
    "company": "Samsara",
    "status": "",
    "title": "Regional Sales Director, Enterprise Select (Southeast)",
-   "url": "https://www.samsara.com/company/careers/roles/7554866?gh_jid=7554866",
+   "url": "https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859",
    "category": "Director of Sales",
-   "location": "Remote - KY",
+   "location": "Remote - TN",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -802,13 +802,13 @@
    "new": false
   },
   {
-   "id": "gh-samsara-7554859",
+   "id": "gh-samsara-7554866",
    "company": "Samsara",
    "status": "",
    "title": "Regional Sales Director, Enterprise Select (Southeast)",
-   "url": "https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859",
+   "url": "https://www.samsara.com/company/careers/roles/7554866?gh_jid=7554866",
    "category": "Director of Sales",
-   "location": "Remote - TN",
+   "location": "Remote - KY",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -893,13 +893,13 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 686
+   "open_roles": 685
   },
   {
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 374
+   "open_roles": 373
   },
   {
    "company": "Decagon",
@@ -935,7 +935,7 @@
    "company": "Harvey",
    "ats": "Ashby",
    "slug": "harvey",
-   "open_roles": 324
+   "open_roles": 322
   },
   {
    "company": "Hex",
@@ -983,13 +983,13 @@
    "company": "MongoDB",
    "ats": "Greenhouse",
    "slug": "mongodb",
-   "open_roles": 431
+   "open_roles": 430
   },
   {
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 187
+   "open_roles": 186
   },
   {
    "company": "Navan",
@@ -1097,7 +1097,7 @@
    "company": "Samsara",
    "ats": "Greenhouse",
    "slug": "samsara",
-   "open_roles": 315
+   "open_roles": 314
   },
   {
    "company": "Sardine",
@@ -1115,7 +1115,7 @@
    "company": "Sierra",
    "ats": "Ashby",
    "slug": "sierra",
-   "open_roles": 195
+   "open_roles": 196
   },
   {
    "company": "Sigma Computing",
@@ -1127,7 +1127,7 @@
    "company": "Spade",
    "ats": "Ashby",
    "slug": "spade",
-   "open_roles": 9
+   "open_roles": 8
   },
   {
    "company": "Stripe",
