@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:56+00:00",
+ "updated": "2026-12-31T14:17+00:00",
  "postings": [
   {
    "id": "ab-lovable-c181ff23-7cb5-4fbd-869a-3290ab7cf76d",
@@ -75,7 +75,7 @@
    "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
    "pay": "$343K\u2013$429K",
    "posted": "2026-12-13",
-   "age_days": 17,
+   "age_days": 18,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -395,7 +395,7 @@
    "office_quote": "",
    "pay": "",
    "posted": "2026-11-11",
-   "age_days": 49,
+   "age_days": 50,
    "stale": false,
    "source": "Greenhouse",
    "score": 70,
@@ -515,7 +515,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 128,
+   "age_days": 129,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -762,13 +762,13 @@
    "new": false
   },
   {
-   "id": "gh-samsara-7554866",
+   "id": "gh-samsara-7554859",
    "company": "Samsara",
    "status": "",
    "title": "Regional Sales Director, Enterprise Select (Southeast)",
-   "url": "https://www.samsara.com/company/careers/roles/7554866?gh_jid=7554866",
+   "url": "https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859",
    "category": "Director of Sales",
-   "location": "Remote - KY",
+   "location": "Remote - TN",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -802,13 +802,13 @@
    "new": false
   },
   {
-   "id": "gh-samsara-7554859",
+   "id": "gh-samsara-7554866",
    "company": "Samsara",
    "status": "",
    "title": "Regional Sales Director, Enterprise Select (Southeast)",
-   "url": "https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859",
+   "url": "https://www.samsara.com/company/careers/roles/7554866?gh_jid=7554866",
    "category": "Director of Sales",
-   "location": "Remote - TN",
+   "location": "Remote - KY",
    "tag": "Remote",
    "office_days": 0,
    "office": "Remote",
@@ -839,7 +839,7 @@
    "company": "AlphaSense",
    "ats": "Greenhouse",
    "slug": "alphasense",
-   "open_roles": 155
+   "open_roles": 154
   },
   {
    "company": "Anthropic",
@@ -893,7 +893,7 @@
    "company": "Databricks",
    "ats": "Greenhouse",
    "slug": "databricks",
-   "open_roles": 684
+   "open_roles": 683
   },
   {
    "company": "Datadog",
@@ -989,7 +989,7 @@
    "company": "Motive",
    "ats": "Greenhouse",
    "slug": "gomotive",
-   "open_roles": 184
+   "open_roles": 183
   },
   {
    "company": "Navan",
