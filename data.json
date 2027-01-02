@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:47+00:00",
+ "updated": "2027-01-02T13:26+00:00",
  "postings": [
   {
    "id": "ab-perplexity-72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539",
@@ -55,7 +55,7 @@
    "office_quote": "Team members work on-site three days a week\u2014Monday, Wednesday, and Thursday\u2014and enjoy up to four weeks annually of fully flexible remote work.",
    "pay": "$343K\u2013$429K",
    "posted": "2026-12-13",
-   "age_days": 19,
+   "age_days": 20,
    "stale": false,
    "source": "Greenhouse",
    "score": 90,
@@ -515,7 +515,7 @@
    "office_quote": "",
    "pay": "$280K\u2013$330K",
    "posted": "2026-08-24",
-   "age_days": 130,
+   "age_days": 131,
    "stale": true,
    "source": "Lever",
    "score": 50,
@@ -899,7 +899,7 @@
    "company": "Datadog",
    "ats": "Greenhouse",
    "slug": "datadog",
-   "open_roles": 373
+   "open_roles": 378
   },
   {
    "company": "Decagon",
